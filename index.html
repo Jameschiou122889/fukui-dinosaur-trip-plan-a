@@ -1,0 +1,5821 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEC 海外知識之旅 — 福井恐龍五日團</title>
+
+<!-- PWA Meta Tags -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="福井恐龍團">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1a1a2e">
+
+<!-- Favicon & Icons -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Ccircle cx='96' cy='96' r='96' fill='%231a1a2e'/%3E%3Ctext x='96' y='110' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='60' fill='%23d4a574'%3ESEC%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Ccircle cx='96' cy='96' r='96' fill='%231a1a2e'/%3E%3Ctext x='96' y='110' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='60' fill='%23d4a574'%3ESEC%3C/text%3E%3C/svg%3E">
+
+<!-- PWA Manifest -->
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22SEC%20%E7%A6%8F%E4%BA%95%E6%81%90%E9%BE%8D%E4%BA%94%E6%97%A5%E5%9C%98%22%2C%22short_name%22%3A%22%E7%A6%8F%E4%BA%95%E6%81%90%E9%BE%8D%E5%9C%98%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%231a1a2e%22%2C%22theme_color%22%3A%22%231a1a2e%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520192%2520192'%253E%253Ccircle%2520cx%3D'96'%2520cy%3D'96'%2520r%3D'96'%2520fill%3D'%25231a1a2e'%2F%253E%253Ctext%2520x%3D'96'%2520y%3D'110'%2520text-anchor%3D'middle'%2520font-family%3D'Arial'%2520font-weight%3D'bold'%2520font-size%3D'60'%2520fill%3D'%2523d4a574'%253ESEC%253C%2Ftext%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
+
+<!-- Google Fonts -->
+<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Noto+Serif+TC:wght@400;600;700&family=Source+Sans+3:wght@400;600&display=swap');</style>
+
+<style>
+/* ==================== RESET & BASE ==================== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --dark: #1a1a2e;
+  --cream: #faf5f0;
+  --forest: #1b3a2d;
+  --amber: #d4a574;
+  --amber-glow: rgba(212, 165, 116, 0.25);
+  --text-light: #f5efe6;
+  --text-dark: #2c2c2c;
+  --text-muted: #8a8a8a;
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: 'Source Sans 3', 'Noto Serif TC', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ==================== TYPOGRAPHY ==================== */
+.font-display {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+}
+
+.font-serif {
+  font-family: 'Noto Serif TC', serif;
+}
+
+/* ==================== SCROLL ANIMATIONS ==================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.15s; }
+.reveal-delay-2 { transition-delay: 0.3s; }
+.reveal-delay-3 { transition-delay: 0.45s; }
+
+/* ==================== HERO SECTION ==================== */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/13/Fukui_Prefectural_Dinosaur_Museum_20231217.jpg');
+  background-size: cover;
+  background-position: center 40%;
+  filter: brightness(0.7);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(15, 12, 8, 0.3) 0%,
+    rgba(15, 12, 8, 0.2) 40%,
+    rgba(15, 12, 8, 0.6) 70%,
+    rgba(15, 12, 8, 0.85) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 24px;
+}
+
+.hero-logo {
+  display: inline-block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--amber);
+  border: 1px solid rgba(212, 165, 116, 0.4);
+  padding: 6px 20px;
+  margin-bottom: 32px;
+  opacity: 0;
+  animation: fadeInDown 1s 0.3s forwards;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+  opacity: 0;
+  animation: fadeInUp 1s 0.5s forwards;
+}
+
+.hero-subtitle {
+  font-family: 'Noto Serif TC', serif;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: rgba(245, 239, 230, 0.85);
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin-bottom: 48px;
+  opacity: 0;
+  animation: fadeInUp 1s 0.7s forwards;
+}
+
+.hero-pills {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeInUp 1s 0.9s forwards;
+}
+
+.hero-pill {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--text-light);
+  padding: 8px 20px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-family: 'Noto Serif TC', serif;
+  letter-spacing: 1px;
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.6);
+  animation: bounce 2s infinite 2s;
+  cursor: pointer;
+}
+
+.hero-scroll svg {
+  width: 28px;
+  height: 28px;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+  40% { transform: translateX(-50%) translateY(-12px); }
+  60% { transform: translateX(-50%) translateY(-6px); }
+}
+
+/* ==================== INTRO SECTION ==================== */
+.intro-section {
+  background: var(--cream);
+  padding: 100px 0 120px;
+}
+
+.intro-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.intro-quote {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.4;
+  position: relative;
+}
+
+.intro-quote::before {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--amber);
+  margin-bottom: 32px;
+}
+
+.intro-body p {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 2;
+  margin-bottom: 16px;
+}
+
+.intro-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==================== DAY SECTIONS ==================== */
+
+/* Day section - Dark variant */
+.day-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.day-dark {
+  background: var(--dark);
+  color: var(--text-light);
+  padding: 100px 0;
+}
+
+.day-cream {
+  background: var(--cream);
+  color: var(--text-dark);
+  padding: 100px 0;
+}
+
+.day-hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.day-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.5);
+}
+
+.day-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 46, 0.85) 0%,
+    rgba(26, 26, 46, 0.5) 100%
+  );
+}
+
+.day-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 40px;
+}
+
+.day-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  overflow: hidden;
+}
+
+.day-split {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.day-split > * {
+  min-width: 0;
+}
+
+.day-split.reverse {
+  grid-template-columns: 3fr 2fr;
+}
+
+.day-number {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(6rem, 12vw, 10rem);
+  font-weight: 900;
+  opacity: 0.08;
+  line-height: 1;
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  pointer-events: none;
+  color: currentColor;
+}
+
+.day-number-inline {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(4rem, 8vw, 7rem);
+  font-weight: 900;
+  opacity: 0.12;
+  line-height: 1;
+  color: #fff;
+  margin-bottom: -20px;
+}
+
+.day-label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 8px;
+}
+
+.day-title {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.day-desc {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1rem;
+  line-height: 1.9;
+  opacity: 0.85;
+  margin-bottom: 24px;
+}
+
+.day-items-elegant {
+  list-style: none;
+  padding: 0;
+}
+
+.day-items-elegant li {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.95rem;
+  gap: 16px;
+}
+
+.day-cream .day-items-elegant li {
+  border-bottom-color: rgba(0, 0, 0, 0.06);
+}
+
+.venue-gallery-section .day-items-elegant li {
+  color: rgba(245, 239, 230, 0.9);
+}
+
+.venue-gallery-section .day-items-elegant .item-price {
+  color: rgba(245, 239, 230, 0.6);
+}
+
+.venue-gallery-section .accommodation-li span,
+.venue-gallery-section .accommodation-links a {
+  color: rgba(245, 239, 230, 0.8);
+}
+
+.day-items-elegant li:last-child {
+  border-bottom: none;
+}
+
+.day-items-elegant .item-price {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  opacity: 0.6;
+  white-space: nowrap;
+}
+
+.day-image-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.2);
+}
+
+.day-image-wrapper img {
+  width: 100%;
+  max-width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.day-image-wrapper:hover img {
+  transform: scale(1.03);
+}
+
+/* ==================== DAY 2 VENUE GALLERY ==================== */
+.venue-gallery-section {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.venue-gallery-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/13/Fukui_Prefectural_Dinosaur_Museum_20231217.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.3);
+}
+
+.venue-gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(26, 26, 46, 0.9) 0%,
+    rgba(26, 26, 46, 0.6) 50%,
+    rgba(26, 26, 46, 0.9) 100%
+  );
+}
+
+.venue-gallery-content {
+  position: relative;
+  z-index: 2;
+  padding: 80px 0;
+}
+
+.venue-gallery-title {
+  text-align: center;
+  padding: 0 40px;
+  margin-bottom: 48px;
+}
+
+.venue-gallery-title .day-number-inline {
+  display: block;
+}
+
+.venue-gallery-title h2 {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #fff;
+  font-weight: 700;
+}
+
+.venue-scroll-container {
+  overflow-x: auto;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 20px 40px 40px;
+}
+
+.venue-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.venue-scroll-track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.venue-card {
+  width: 320px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform var(--transition), box-shadow var(--transition);
+  cursor: default;
+}
+
+.venue-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 32px 64px rgba(0, 0, 0, 0.4);
+}
+
+.venue-card-photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.venue-card-body {
+  padding: 24px;
+}
+
+.venue-card-name {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.venue-card-desc {
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.65);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.venue-card-price {
+  display: inline-block;
+  background: var(--amber);
+  color: #1a1a2e;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+}
+
+.venue-card-price.free {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--text-light);
+}
+.venue-card-price .included-tag {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  background: rgba(255,255,255,0.2);
+  color: #1a1a2e;
+  padding: 2px 6px;
+  border-radius: 4px;
+  vertical-align: middle;
+}
+
+.venue-card-links {
+  display: flex;
+  gap: 8px;
+}
+
+.venue-card-link {
+  font-size: 0.75rem;
+  color: var(--amber);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.venue-card-link:hover {
+  border-bottom-color: var(--amber);
+}
+
+/* ==================== ACCOMMODATION ITEM ==================== */
+.accommodation-li {
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+.accommodation-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+.accommodation-links a {
+  font-size: 0.8rem;
+  color: var(--amber);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s;
+}
+.accommodation-links a:hover {
+  border-bottom-color: var(--amber);
+}
+.accommodation-img {
+  margin-top: 8px;
+  width: 100%;
+  max-width: 320px;
+  border-radius: 8px;
+  object-fit: cover;
+  height: 160px;
+}
+.accommodation-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.accommodation-features .feat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.75rem;
+  color: rgba(245,239,230,0.7);
+  white-space: nowrap;
+}
+
+/* ==================== DAY 3 ROUTE VIZ ==================== */
+.route-viz {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 40px 0;
+  flex-wrap: wrap;
+}
+
+.route-city {
+  text-align: center;
+}
+
+.route-city-name {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.route-city-sub {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.route-line {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 0 24px;
+}
+
+.route-dash {
+  width: 80px;
+  height: 2px;
+  background: repeating-linear-gradient(
+    to right,
+    var(--amber) 0px,
+    var(--amber) 8px,
+    transparent 8px,
+    transparent 14px
+  );
+}
+
+.route-badge {
+  background: var(--amber);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+/* ==================== OPTIONAL EXPERIENCES ==================== */
+.options-section {
+  background: var(--cream);
+  padding: 100px 0 120px;
+}
+
+.options-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.section-header .label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 12px;
+}
+
+.section-header h2 {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+}
+
+.section-header.light h2 {
+  color: var(--text-light);
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.option-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--dark);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.option-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.15);
+}
+
+.option-card-photo {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.option-card:hover .option-card-photo {
+  transform: scale(1.05);
+}
+
+.option-card-glass {
+  padding: 20px 24px;
+  background: var(--dark);
+  color: var(--text-light);
+  flex: 1;
+}
+
+.option-card.checked .option-card-glass {
+  background: rgba(27, 58, 45, 0.85);
+}
+
+@media (max-width: 768px) {
+  .option-card-photo {
+    aspect-ratio: 16 / 9;
+  }
+  .option-card-glass {
+    padding: 16px;
+  }
+  .option-card-name { font-size: 1rem; }
+  .option-card-desc { font-size: 0.8rem; line-height: 1.5; }
+  .option-card-prices { font-size: 0.8rem; }
+}
+
+.option-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.option-card-name {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Custom toggle */
+.toggle-switch {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.toggle-switch input {
+  display: none;
+}
+
+.toggle-slider {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.toggle-slider::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.3s;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-switch input:checked + .toggle-slider {
+  background: var(--amber);
+}
+
+.toggle-switch input:checked + .toggle-slider::after {
+  transform: translateX(20px);
+}
+
+.option-card-desc {
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.7);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.option-card-prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.55);
+}
+
+.option-card-status {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 100px;
+  transition: all 0.3s;
+}
+
+.option-card.checked .option-card-status {
+  background: var(--amber);
+  color: var(--dark);
+}
+
+.option-card:not(.checked) .option-card-status {
+  background: rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ==================== PRICE CALCULATOR + REGISTRATION (merged) ==================== */
+.calc-reg-section {
+  background: var(--dark);
+  padding: 100px 0 120px;
+}
+
+/* Keep legacy .calc-section references for print */
+.calc-section {
+  background: var(--dark);
+  padding: 100px 0 120px;
+}
+
+.calc-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.calc-inputs-row {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  margin-bottom: 56px;
+  flex-wrap: wrap;
+}
+
+.calc-input-group {
+  text-align: center;
+}
+
+.calc-input-label {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  color: rgba(245, 239, 230, 0.6);
+  margin-bottom: 16px;
+}
+
+.calc-num-control {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.calc-num-btn {
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text-light);
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calc-num-btn:first-child {
+  border-radius: 12px 0 0 12px;
+}
+
+.calc-num-btn:last-child {
+  border-radius: 0 12px 12px 0;
+}
+
+.calc-num-btn:hover {
+  background: rgba(212, 165, 116, 0.2);
+  border-color: var(--amber);
+}
+
+.calc-num-value {
+  width: 80px;
+  height: 48px;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--amber);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: none;
+  border-right: none;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.calc-num-value::-webkit-inner-spin-button,
+.calc-num-value::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+/* Big price display */
+.calc-price-display {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.calc-price-card {
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.calc-price-card.primary {
+  background: linear-gradient(135deg, rgba(212, 165, 116, 0.1), rgba(212, 165, 116, 0.05));
+  border-color: rgba(212, 165, 116, 0.2);
+  box-shadow: 0 0 60px rgba(212, 165, 116, 0.08);
+}
+
+.calc-price-label {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.5);
+  margin-bottom: 12px;
+}
+
+.calc-price-value {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+  color: var(--amber);
+}
+
+.calc-price-card.primary .calc-price-value {
+  text-shadow: 0 0 30px rgba(212, 165, 116, 0.3);
+}
+
+.calc-price-sub {
+  font-size: 0.75rem;
+  color: rgba(245, 239, 230, 0.35);
+  margin-top: 8px;
+}
+
+/* Expandable detail */
+.calc-detail-toggle {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.calc-detail-btn {
+  background: none;
+  border: none;
+  color: var(--amber);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 8px 24px;
+  border-bottom: 1px solid rgba(212, 165, 116, 0.3);
+  transition: all 0.3s;
+}
+
+.calc-detail-btn:hover {
+  border-bottom-color: var(--amber);
+}
+
+.calc-detail-btn .arrow {
+  display: inline-block;
+  transition: transform 0.3s;
+  margin-left: 4px;
+}
+
+.calc-detail-btn.open .arrow {
+  transform: rotate(180deg);
+}
+
+.calc-detail-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.calc-detail-body.open {
+  max-height: 2000px;
+}
+
+.calc-exchange-note {
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.3);
+  margin-bottom: 32px;
+}
+
+/* Breakdown table redesigned */
+.breakdown-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.breakdown-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(245, 239, 230, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-weight: 600;
+}
+
+.breakdown-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: var(--text-light);
+  font-family: 'Noto Serif TC', serif;
+}
+
+.breakdown-table tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.breakdown-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-family: 'Source Sans 3', sans-serif;
+}
+
+.breakdown-table .total-row td {
+  font-weight: 700;
+  border-top: 1px solid rgba(212, 165, 116, 0.3);
+  border-bottom: none;
+  padding-top: 16px;
+}
+
+.breakdown-table .margin-row td {
+  color: #7ec89b;
+  font-weight: 600;
+  border-bottom: none;
+}
+
+/* ==================== SEC HIGHLIGHTS ==================== */
+.highlights-section {
+  background: var(--forest);
+  padding: 100px 0 120px;
+}
+
+.highlights-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.highlight-card {
+  padding: 32px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.highlight-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(212, 165, 116, 0.2);
+}
+
+.highlight-icon {
+  flex-shrink: 0;
+  font-size: 2rem;
+  line-height: 1;
+  width: 48px;
+  text-align: center;
+}
+
+.highlight-body strong {
+  display: block;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.05rem;
+  color: var(--text-light);
+  margin-bottom: 6px;
+}
+
+.highlight-body p {
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.55);
+  line-height: 1.6;
+}
+
+/* ==================== NOTES ==================== */
+.notes-section {
+  background: var(--cream);
+  padding: 80px 0 100px;
+}
+
+.notes-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.notes-subtitle {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.notes-list {
+  list-style: none;
+}
+
+.notes-list li {
+  padding: 16px 0 16px 24px;
+  position: relative;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.notes-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 22px;
+  width: 6px;
+  height: 6px;
+  background: var(--amber);
+  border-radius: 50%;
+}
+
+.notes-list li:last-child {
+  border-bottom: none;
+}
+
+.notes-list li strong {
+  color: var(--text-dark);
+}
+
+/* ==================== FOOTER CTA ==================== */
+.footer-cta {
+  background: var(--dark);
+  padding: 100px 0 80px;
+  text-align: center;
+}
+
+.footer-cta-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.footer-cta h2 {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 40px;
+}
+
+.footer-cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 64px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 40px;
+  border-radius: 100px;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: all var(--transition);
+  letter-spacing: 1px;
+}
+
+.btn-amber {
+  background: var(--amber);
+  color: var(--dark);
+}
+
+.btn-amber:hover {
+  background: #c89660;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(212, 165, 116, 0.3);
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: var(--text-light);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.btn-outline-white:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.footer-brand {
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer-brand-name {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  color: rgba(245, 239, 230, 0.4);
+}
+
+.footer-brand-name a {
+  color: rgba(245, 239, 230, 0.5);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-brand-name a:hover {
+  color: var(--amber);
+}
+.footer-agency {
+  font-size: 0.75rem;
+  color: rgba(245, 239, 230, 0.3);
+  margin-top: 8px;
+}
+.footer-agency strong {
+  color: rgba(245, 239, 230, 0.5);
+}
+
+/* ==================== PWA INSTALL BANNER ==================== */
+#install-banner {
+  display: none;
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 900;
+  background: rgba(26, 26, 46, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 100px;
+  padding: 12px 12px 12px 24px;
+  display: none;
+  align-items: center;
+  gap: 16px;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.85rem;
+  color: var(--text-light);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+  white-space: nowrap;
+}
+
+#install-banner button {
+  border: none;
+  cursor: pointer;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  border-radius: 100px;
+  padding: 8px 20px;
+  transition: all 0.3s;
+}
+
+#install-banner .install-btn {
+  background: var(--amber);
+  color: var(--dark);
+}
+
+#install-banner .install-btn:hover {
+  background: #c89660;
+}
+
+#install-banner .dismiss-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+#install-banner .dismiss-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+  .intro-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .day-split,
+  .day-split.reverse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .options-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .calc-price-display {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    letter-spacing: 0;
+  }
+
+  .hero-pills {
+    gap: 8px;
+  }
+
+  .hero-pill {
+    font-size: 0.75rem;
+    padding: 6px 14px;
+  }
+
+  .day-dark,
+  .day-cream {
+    padding: 60px 0;
+  }
+
+  .day-inner {
+    padding: 0 24px;
+  }
+
+  .day-hero-content {
+    padding: 60px 24px;
+  }
+
+  .venue-scroll-container {
+    padding: 20px 24px 40px;
+  }
+
+  .venue-card {
+    width: 280px;
+  }
+
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .options-inner,
+  .calc-inner,
+  .highlights-inner,
+  .notes-inner,
+  .footer-cta-inner {
+    padding: 0 24px;
+  }
+
+  .intro-inner {
+    padding: 0 24px;
+  }
+
+  .intro-section {
+    padding: 60px 0 80px;
+  }
+
+  .options-section,
+  .highlights-section,
+  .footer-cta {
+    padding: 60px 0 80px;
+  }
+
+  .calc-section,
+  .calc-reg-section {
+    padding: 60px 0 80px;
+  }
+
+  .calc-inputs-row {
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .footer-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 320px;
+    justify-content: center;
+  }
+
+  .route-dash {
+    width: 40px;
+  }
+
+  .route-line {
+    padding: 0 12px;
+  }
+
+  .day-items-elegant li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .day-items-elegant .item-price {
+    text-align: left;
+  }
+
+  #install-banner {
+    left: 16px;
+    right: 16px;
+    transform: none;
+    border-radius: 16px;
+    padding: 16px;
+    gap: 12px;
+    white-space: normal;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .venue-card {
+    width: 260px;
+  }
+
+  .section-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .breakdown-table {
+    font-size: 0.8rem;
+  }
+
+  .breakdown-table th,
+  .breakdown-table td {
+    padding: 10px 8px;
+  }
+}
+
+/* ==================== PLAN SUMMARY & TRANSITION ==================== */
+.reg-transition {
+  text-align: center;
+  margin: 48px 0 40px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.reg-transition p {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1rem;
+  color: rgba(245, 239, 230, 0.6);
+  letter-spacing: 1px;
+}
+
+.your-plan-summary {
+  background: linear-gradient(135deg, rgba(212, 165, 116, 0.1), rgba(212, 165, 116, 0.05));
+  border: 1px solid rgba(212, 165, 116, 0.2);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 48px;
+  font-family: 'Noto Serif TC', serif;
+  color: var(--text-light);
+  line-height: 2;
+  font-size: 0.95rem;
+}
+
+.your-plan-summary strong {
+  color: var(--amber);
+  font-size: 1.05rem;
+}
+
+.your-plan-summary .plan-note {
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.4);
+  margin-top: 4px;
+}
+
+/* ==================== EXTRA PHOTOS PLACEHOLDER ==================== */
+.extra-photos { margin-top: 12px; }
+.extra-photo-grid {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px 0;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201,169,110,0.3) transparent;
+}
+/* Gallery: main image + thumbnail strip */
+.photo-gallery-main {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: block;
+}
+.extra-photo-grid {
+  gap: 6px !important;
+}
+.extra-photo-grid img {
+  width: 80px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+  opacity: 0.6;
+  border: 2px solid transparent;
+}
+.extra-photo-grid img:hover { opacity: 1; }
+.extra-photo-grid img.gallery-active {
+  opacity: 1;
+  border-color: var(--amber);
+}
+.extra-photo-placeholder {
+  background: rgba(201,169,110,0.1);
+  border: 1px dashed rgba(201,169,110,0.3);
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  color: #c9a96e;
+  font-size: 0.85rem;
+}
+
+/* ==================== TRANSFER PANEL ANIMATION ==================== */
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.transfer-detail-panel { animation: fadeSlideIn 0.3s ease; }
+
+/* ==================== IMAGE FALLBACK ==================== */
+.venue-img-fallback {
+  background: #1a2332;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c9a96e;
+  font-size: 1.2rem;
+  min-height: 200px;
+  font-family: 'Noto Serif TC', serif;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ==================== REGISTRATION FORM ==================== */
+.reg-section {
+  background: var(--dark);
+  padding: 100px 0 120px;
+}
+
+.reg-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.reg-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.reg-pricing-card {
+  padding: 24px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.reg-pricing-card .price-label {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.6);
+  margin-bottom: 8px;
+}
+
+.reg-pricing-card .price-value {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--amber);
+  margin-bottom: 4px;
+}
+
+.reg-pricing-card .price-note {
+  font-size: 0.75rem;
+  color: rgba(245, 239, 230, 0.4);
+  line-height: 1.4;
+}
+
+.reg-form-group {
+  margin-bottom: 32px;
+}
+
+.reg-form-group legend,
+.reg-form-group > label {
+  display: block;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-light);
+  margin-bottom: 12px;
+}
+
+.reg-form-group .required-mark {
+  color: #e57373;
+  margin-left: 4px;
+}
+
+.reg-checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reg-checkbox-group label,
+.reg-radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  color: rgba(245, 239, 230, 0.8);
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.reg-checkbox-group label:hover,
+.reg-radio-group label:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.reg-checkbox-group input[type="checkbox"],
+.reg-radio-group input[type="radio"] {
+  accent-color: var(--amber);
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.reg-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.reg-text-input,
+.reg-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-light);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.reg-text-input:focus,
+.reg-textarea:focus {
+  border-color: var(--amber);
+}
+
+.reg-text-input::placeholder,
+.reg-textarea::placeholder {
+  color: rgba(245, 239, 230, 0.3);
+}
+
+.reg-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.reg-input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.reg-input-row.three-col {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.reg-input-item label {
+  display: block;
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.5);
+  margin-bottom: 6px;
+  font-family: 'Noto Serif TC', serif;
+}
+
+.reg-input-item .reg-text-input {
+  width: 100%;
+}
+
+.reg-flights-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.reg-flights-table th {
+  padding: 10px 12px;
+  text-align: left;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(245, 239, 230, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.reg-flights-table td {
+  padding: 10px 12px;
+  color: rgba(245, 239, 230, 0.75);
+  font-family: 'Noto Serif TC', serif;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.reg-participant-block {
+  padding: 24px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 16px;
+}
+
+.reg-participant-block h4 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.95rem;
+  color: var(--amber);
+  margin-bottom: 16px;
+}
+
+.reg-consent-text {
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.55);
+  line-height: 1.6;
+  margin-left: 28px;
+  margin-top: -4px;
+}
+
+.reg-room-note {
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.45);
+  line-height: 1.6;
+  margin-top: 8px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  white-space: pre-line;
+}
+
+.reg-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 48px;
+  border-radius: 100px;
+  background: var(--amber);
+  color: var(--dark);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  letter-spacing: 1px;
+}
+
+.reg-submit-btn:hover {
+  background: #c89660;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(212, 165, 116, 0.3);
+}
+
+.reg-submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.reg-thank-you {
+  display: none;
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.reg-thank-you h3 {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: 1.8rem;
+  color: var(--text-light);
+  margin-bottom: 16px;
+}
+
+.reg-thank-you p {
+  color: rgba(245, 239, 230, 0.7);
+  font-family: 'Noto Serif TC', serif;
+  margin-bottom: 24px;
+}
+
+.reg-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 32px 0;
+}
+
+/* ==================== INTERNAL-ONLY ==================== */
+.internal-only {
+  display: none;
+}
+
+.internal-cost-section {
+  margin-top: 32px;
+  padding: 24px;
+  border-radius: 12px;
+  background: rgba(126, 200, 155, 0.06);
+  border: 1px solid rgba(126, 200, 155, 0.15);
+}
+
+.internal-cost-section h3 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1rem;
+  color: #7ec89b;
+  margin-bottom: 16px;
+}
+
+.internal-cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.internal-cost-table th {
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(126, 200, 155, 0.6);
+  border-bottom: 1px solid rgba(126, 200, 155, 0.2);
+}
+
+.internal-cost-table td {
+  padding: 8px 12px;
+  color: rgba(245, 239, 230, 0.75);
+  font-family: 'Noto Serif TC', serif;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.internal-cost-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-family: 'Source Sans 3', sans-serif;
+}
+
+.internal-cost-table .subtotal td {
+  font-weight: 700;
+  color: #7ec89b;
+  border-top: 1px solid rgba(126, 200, 155, 0.2);
+}
+
+.internal-note {
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.45);
+  line-height: 1.6;
+}
+
+/* ==================== INTERACTIVE CONFIGURATOR ==================== */
+.configurator {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.configurator > h2 {
+  font-family: 'Playfair Display', 'Noto Serif TC', serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 900;
+  color: var(--amber);
+  text-align: center;
+  margin-bottom: 8px;
+  text-shadow: 0 0 40px rgba(212, 165, 116, 0.2);
+}
+
+.configurator > p {
+  text-align: center;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.95rem;
+  color: rgba(245, 239, 230, 0.5);
+  margin-bottom: 40px;
+}
+
+.config-step {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(201, 169, 110, 0.15);
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+}
+
+.config-step h3 {
+  color: #c9a96e;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.config-step > p.config-hint {
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.4);
+  margin-bottom: 16px;
+}
+
+.config-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.config-row > label {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.95rem;
+  color: rgba(245, 239, 230, 0.8);
+  min-width: 160px;
+  flex-shrink: 0;
+}
+
+.config-row .config-hint {
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.35);
+  flex-basis: 100%;
+  margin-top: -8px;
+  padding-left: 176px;
+}
+
+.config-row input[type="date"],
+.config-row select {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-light);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+  min-width: 200px;
+}
+
+.config-row input[type="date"]:focus,
+.config-row select:focus {
+  border-color: var(--amber);
+}
+
+.config-row select option {
+  background: #1a1a2e;
+  color: #f5efe6;
+}
+
+/* ==================== ROOM CARDS ==================== */
+.room-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 12px;
+  transition: border-color 0.3s;
+}
+.room-card:hover { border-color: rgba(201,169,110,0.3); }
+.room-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.room-card-header h4 {
+  font-family: 'Noto Serif TC', serif;
+  color: var(--amber);
+  font-size: 1rem;
+  margin: 0;
+}
+.room-remove-btn {
+  background: none;
+  border: 1px solid rgba(255,100,100,0.3);
+  color: rgba(255,100,100,0.6);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.room-remove-btn:hover { background: rgba(255,100,100,0.1); color: #ff6b6b; }
+.room-guest-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.room-guest-row label {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.85rem;
+  color: rgba(245,239,230,0.7);
+  min-width: 80px;
+}
+.room-guest-row select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  color: var(--text-light);
+  font-size: 0.85rem;
+  outline: none;
+}
+.room-guest-row select option { background: #1a1a2e; color: #f5efe6; }
+.child-ages-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-left: 92px;
+  margin-bottom: 8px;
+}
+.child-ages-row select {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  color: var(--text-light);
+  font-size: 0.8rem;
+}
+.child-ages-row select option { background: #1a1a2e; }
+.add-room-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 2px dashed rgba(201,169,110,0.3);
+  border-radius: 12px;
+  background: none;
+  color: var(--amber);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+.add-room-btn:hover { border-color: var(--amber); background: rgba(201,169,110,0.05); }
+.room-type-select {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(201,169,110,0.3);
+  background: rgba(201,169,110,0.08);
+  color: var(--amber);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.85rem;
+  outline: none;
+}
+.room-type-select option { background: #1a1a2e; color: #f5efe6; }
+
+/* Pill selector */
+.pill-selector {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(201, 169, 110, 0.3);
+  background: transparent;
+  color: #a0a0a0;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+}
+
+.pill.active {
+  background: rgba(201, 169, 110, 0.15);
+  border-color: #c9a96e;
+  color: #c9a96e;
+}
+
+.pill:hover:not(.active) {
+  border-color: rgba(201, 169, 110, 0.5);
+  color: #c9a96e;
+}
+
+.pill-selector-vertical {
+  flex-direction: column;
+}
+.pill-selector-vertical .pill {
+  text-align: left;
+  border-radius: 12px;
+  padding: 12px 20px;
+  line-height: 1.5;
+}
+
+/* Stepper buttons */
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stepper-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 169, 110, 0.4);
+  background: transparent;
+  color: #c9a96e;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.stepper-btn:hover {
+  background: rgba(201, 169, 110, 0.15);
+}
+
+.stepper-btn:active {
+  background: rgba(201, 169, 110, 0.25);
+  transform: scale(0.95);
+}
+
+.stepper span {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f0e6d2;
+  min-width: 36px;
+  text-align: center;
+}
+
+/* Activity toggle cards */
+.activity-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  transition: all 0.2s;
+}
+
+.activity-card.included {
+  background: rgba(201, 169, 110, 0.08);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+}
+
+.activity-card.optional {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+}
+
+.activity-card.optional:hover {
+  border-color: rgba(201, 169, 110, 0.4);
+}
+
+.activity-status {
+  font-size: 0.8rem;
+  color: #c9a96e;
+  white-space: nowrap;
+  min-width: 60px;
+  flex-shrink: 0;
+}
+
+.activity-info {
+  flex: 1;
+}
+
+.activity-info strong {
+  display: block;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1rem;
+  color: var(--text-light);
+  margin-bottom: 2px;
+}
+
+.activity-info p {
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.55);
+  line-height: 1.4;
+  margin-bottom: 2px;
+}
+
+.activity-price {
+  font-size: 0.8rem;
+  color: rgba(201, 169, 110, 0.7);
+}
+
+/* iOS-style toggle for activity cards */
+.activity-toggle {
+  flex-shrink: 0;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.activity-toggle input {
+  display: none;
+}
+
+.activity-toggle .toggle-slider {
+  display: block;
+  width: 48px;
+  height: 26px;
+  background: #3a3a3a;
+  border-radius: 13px;
+  position: relative;
+  transition: background 0.3s;
+}
+
+.activity-toggle .toggle-slider::before {
+  content: '';
+  width: 22px;
+  height: 22px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.activity-toggle .toggle-slider::after {
+  display: none;
+}
+
+.activity-toggle input:checked + .toggle-slider {
+  background: #c9a96e;
+}
+
+.activity-toggle input:checked + .toggle-slider::before {
+  transform: translateX(22px);
+}
+
+/* Sticky price summary */
+.price-summary-sticky {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: linear-gradient(180deg, transparent 0%, #1a1a2e 25%);
+  padding: 32px 0 20px;
+  margin-top: 32px;
+}
+
+.price-summary-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  background: rgba(15, 25, 35, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(201, 169, 110, 0.3);
+  border-radius: 16px;
+  padding: 20px 24px;
+}
+
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.price-label {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  color: rgba(245, 239, 230, 0.6);
+}
+
+.price-detail {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  color: rgba(245, 239, 230, 0.8);
+}
+
+.price-item.highlight {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(201, 169, 110, 0.2);
+}
+
+.price-item.highlight .price-label {
+  font-size: 1rem;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.price-value {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--amber);
+}
+
+.price-breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 8px;
+}
+
+.price-breakdown span {
+  font-size: 0.8rem;
+  color: rgba(245, 239, 230, 0.45);
+  font-family: 'Noto Serif TC', serif;
+}
+
+.price-note {
+  font-size: 0.75rem;
+  color: rgba(245, 239, 230, 0.3);
+  margin-bottom: 12px;
+}
+
+.price-summary-sticky .cta-button {
+  display: block;
+  width: 100%;
+  padding: 14px 0;
+  border-radius: 100px;
+  background: var(--amber);
+  color: var(--dark);
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.price-summary-sticky .cta-button:hover {
+  background: #c89660;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(212, 165, 116, 0.3);
+}
+
+/* Internal cost display in price summary */
+.price-summary-internal {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(126, 200, 155, 0.3);
+}
+
+.price-summary-internal .price-label {
+  color: rgba(126, 200, 155, 0.7);
+  font-size: 0.8rem;
+}
+
+.price-summary-internal .price-value {
+  color: #7ec89b;
+  font-size: 1rem;
+}
+
+/* Compact registration */
+.reg-compact {
+  max-width: 760px;
+  margin: 0 auto;
+  padding-top: 48px;
+}
+
+.reg-compact h3 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.3rem;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+
+.reg-compact > p {
+  font-size: 0.9rem;
+  color: rgba(245, 239, 230, 0.5);
+  margin-bottom: 24px;
+}
+
+.your-config-summary {
+  background: linear-gradient(135deg, rgba(212, 165, 116, 0.1), rgba(212, 165, 116, 0.05));
+  border: 1px solid rgba(212, 165, 116, 0.2);
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 32px;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.9rem;
+  color: rgba(245, 239, 230, 0.8);
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+.your-config-summary strong {
+  color: var(--amber);
+}
+
+@media (max-width: 768px) {
+  .reg-pricing-grid {
+    grid-template-columns: 1fr;
+  }
+  .reg-input-row,
+  .reg-input-row.three-col {
+    grid-template-columns: 1fr;
+  }
+  .reg-inner {
+    padding: 0 24px;
+  }
+  .reg-section {
+    padding: 60px 0 80px;
+  }
+
+  .config-step {
+    padding: 24px 16px;
+  }
+
+  .config-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .config-row > label {
+    min-width: unset;
+  }
+
+  .config-row .config-hint {
+    padding-left: 0;
+  }
+
+  .config-row input[type="date"],
+  .config-row select {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .stepper-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 1.4rem;
+  }
+
+  .activity-card {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .price-summary-sticky {
+    padding: 24px 16px 16px;
+  }
+
+  .price-summary-inner {
+    padding: 16px 18px;
+  }
+
+  .pill {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .reg-pricing-card .price-value {
+    font-size: 1.3rem;
+  }
+
+  .activity-card.included .activity-status {
+    font-size: 0.7rem;
+    min-width: 50px;
+  }
+
+  .stepper span {
+    font-size: 1.3rem;
+    min-width: 30px;
+  }
+}
+
+/* Mobile venue cards: stack vertically instead of horizontal scroll */
+@media (max-width: 600px) {
+  .venue-scroll-container {
+    overflow: visible;
+    padding: 20px 20px 40px;
+  }
+  .venue-scroll-track {
+    flex-wrap: wrap;
+    width: auto;
+    gap: 16px;
+  }
+  .venue-card {
+    width: 100%;
+    flex-shrink: 1;
+  }
+  .venue-card:hover {
+    transform: none;
+  }
+  /* Sticky nav scroll hint */
+  .sticky-nav::after {
+    content: '';
+    position: absolute;
+    right: 0; top: 0; bottom: 0;
+    width: 32px;
+    background: linear-gradient(to right, transparent, rgba(15,25,35,0.95));
+    pointer-events: none;
+  }
+  /* Larger touch targets */
+  .venue-card-link {
+    padding: 8px 0;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .accommodation-links a {
+    padding: 6px 0;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .pill {
+    min-height: 40px;
+  }
+}
+
+@media print {
+  .price-summary-sticky {
+    position: static;
+    background: none;
+  }
+}
+
+/* ==================== PRINT ==================== */
+@media print {
+  body {
+    background: #fff !important;
+    font-size: 11pt;
+    color: #000 !important;
+  }
+
+  .hero {
+    height: auto !important;
+    min-height: auto !important;
+    background: #1a1a2e !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    padding: 40px 0;
+  }
+
+  .hero-bg,
+  .hero-overlay {
+    display: none;
+  }
+
+  .hero-content {
+    color: #fff;
+  }
+
+  .hero-scroll,
+  #install-banner {
+    display: none !important;
+  }
+
+  /* Convert dark sections to light for printing */
+  .day-dark,
+  .calc-section,
+  .calc-reg-section,
+  .footer-cta {
+    background: #fff !important;
+    color: #000 !important;
+    padding: 30px 0;
+  }
+
+  .day-dark .day-label,
+  .day-dark .day-title,
+  .day-dark .day-desc,
+  .day-dark .day-items-elegant li {
+    color: #000 !important;
+  }
+
+  .day-dark .day-items-elegant li {
+    border-bottom-color: #ddd !important;
+  }
+
+  .venue-gallery-section {
+    min-height: auto !important;
+    background: #f5f5f5 !important;
+    padding: 30px 0;
+  }
+
+  .venue-gallery-bg,
+  .venue-gallery-overlay {
+    display: none;
+  }
+
+  .venue-gallery-content {
+    color: #000;
+  }
+
+  .venue-scroll-container {
+    overflow: visible;
+  }
+
+  .venue-scroll-track {
+    flex-wrap: wrap;
+    width: auto;
+  }
+
+  .venue-card {
+    background: #fff !important;
+    border: 1px solid #ddd !important;
+    backdrop-filter: none !important;
+    break-inside: avoid;
+  }
+
+  .venue-card-name,
+  .venue-card-desc {
+    color: #000 !important;
+  }
+
+  .venue-card-photo {
+    height: 120px;
+  }
+
+  .day-hero {
+    min-height: auto !important;
+    background: #f5f5f5 !important;
+    padding: 30px 0;
+  }
+
+  .day-hero-bg,
+  .day-hero-overlay {
+    display: none;
+  }
+
+  .day-hero-content {
+    color: #000;
+  }
+
+  .day-number-inline {
+    color: #000 !important;
+  }
+
+  .venue-gallery-title h2 {
+    color: #000 !important;
+  }
+
+  .highlights-section {
+    background: #f5f5f5 !important;
+    padding: 30px 0;
+  }
+
+  .highlight-card {
+    background: #fff !important;
+    border: 1px solid #ddd !important;
+    break-inside: avoid;
+  }
+
+  .highlight-body strong,
+  .highlight-body p {
+    color: #000 !important;
+  }
+
+  .section-header h2,
+  .section-header .label {
+    color: #000 !important;
+  }
+
+  .option-card {
+    break-inside: avoid;
+  }
+
+  .option-card-glass {
+    position: relative;
+    background: #f5f5f5 !important;
+    backdrop-filter: none !important;
+  }
+
+  .option-card-name,
+  .option-card-desc,
+  .option-card-prices {
+    color: #000 !important;
+  }
+
+  .toggle-switch {
+    display: none;
+  }
+
+  .calc-inner * {
+    color: #000 !important;
+  }
+
+  .calc-price-card {
+    background: #f5f5f5 !important;
+    border: 1px solid #ddd !important;
+  }
+
+  .calc-price-value {
+    color: #333 !important;
+  }
+
+  .calc-num-btn {
+    display: none;
+  }
+
+  .calc-num-value {
+    color: #000 !important;
+    border: 1px solid #ddd !important;
+  }
+
+  .calc-detail-body {
+    max-height: none !important;
+  }
+
+  .breakdown-table th,
+  .breakdown-table td {
+    color: #000 !important;
+    border-bottom-color: #ddd !important;
+  }
+
+  .footer-cta {
+    background: #1a1a2e !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .day-image-wrapper img {
+    height: 200px;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  section,
+  .day-section {
+    break-inside: avoid;
+  }
+
+  a { text-decoration: none; }
+}
+
+/* ==================== STICKY NAV ==================== */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(15, 25, 35, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(201, 169, 110, 0.2);
+  padding: 0;
+}
+.sticky-nav-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.nav-link {
+  color: #999;
+  text-decoration: none;
+  padding: 14px 20px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s;
+}
+.nav-link:hover, .nav-link.active {
+  color: #c9a96e;
+  border-bottom-color: #c9a96e;
+}
+@media print { .sticky-nav { display: none; } }
+
+/* ==================== PLAN TABLE HEADER (clickable) ==================== */
+.plan-col-header:hover {
+  background: rgba(201,169,110,0.15) !important;
+}
+.plan-col-header.active-col {
+  box-shadow: inset 0 -3px 0 0 var(--amber);
+  background: rgba(201,169,110,0.1) !important;
+}
+
+
+/* ==================== ABOUT SEC ==================== */
+.about-sec-section {
+  background: var(--dark);
+  padding: 80px 0 100px;
+}
+.about-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.about-sec-section .section-title {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.8rem;
+  color: var(--text-light);
+  text-align: center;
+  margin-bottom: 48px;
+}
+.about-sec-section .section-label {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 12px;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.about-card {
+  padding: 32px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background var(--transition), border-color var(--transition);
+}
+.about-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(212, 165, 116, 0.2);
+}
+.about-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+.about-card strong {
+  display: block;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.05rem;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+.about-card p {
+  font-size: 0.85rem;
+  color: rgba(245, 239, 230, 0.55);
+  line-height: 1.6;
+}
+@media (max-width: 600px) {
+  .about-grid { grid-template-columns: 1fr; }
+}
+
+/* ==================== POLICY TABLE ==================== */
+.policy-block {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+.policy-block h3 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+.policy-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+.policy-table th { background: rgba(201,169,110,0.15); color: #c9a96e; padding: 10px; text-align: left; font-family: 'Noto Serif TC', serif; font-size: 0.9rem; }
+.policy-table td { padding: 10px; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 0.9rem; color: #555; }
+.policy-note { font-size: 0.8rem; color: #888; margin-top: 8px; }
+
+/* ==================== TRAVEL INFO ==================== */
+.travel-info-section { background: #f5f0e8; color: #1a2332; padding: 60px 20px; }
+.travel-info-inner { max-width: 900px; margin: 0 auto; }
+.travel-info-section .section-title {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.8rem;
+  color: #1a2332;
+  text-align: center;
+  margin-bottom: 36px;
+}
+.travel-info-section .section-label {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 12px;
+}
+.info-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 24px; border-bottom: 2px solid #ddd; }
+.info-tab { background: none; border: none; padding: 12px 16px; cursor: pointer; color: #666; font-size: 0.85rem; white-space: nowrap; border-bottom: 2px solid transparent; margin-bottom: -2px; font-family: 'Noto Serif TC', serif; }
+.info-tab.active { color: #1a2332; border-bottom-color: #c9a96e; font-weight: 600; }
+.info-panel { display: none; }
+.info-panel.active { display: block; }
+.info-panel h3 { margin-bottom: 12px; font-family: 'Noto Serif TC', serif; font-size: 1.1rem; }
+.info-panel ul { list-style: none; padding: 0; }
+.info-panel li { padding: 8px 0; border-bottom: 1px solid #e0d8cc; line-height: 1.6; font-size: 0.9rem; }
+.info-panel li:last-child { border-bottom: none; }
+
+/* ==================== DAY MEALS ==================== */
+.day-meals {
+  background: rgba(201,169,110,0.08);
+  border-left: 3px solid #c9a96e;
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
+}
+.day-cream .day-meals { background: rgba(201,169,110,0.1); }
+.meal-row {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.day-cream .meal-row { border-bottom-color: rgba(0,0,0,0.05); }
+.meal-row:last-child { border-bottom: none; }
+.meal-label {
+  min-width: 50px;
+  font-weight: 600;
+  color: #c9a96e;
+  font-size: 0.85rem;
+}
+.meal-detail { color: #ccc; font-size: 0.85rem; line-height: 1.5; }
+.day-cream .meal-detail { color: #666; }
+.meal-row.self-pay .meal-detail { color: #999; font-style: italic; }
+.day-cream .meal-row.self-pay .meal-detail { color: #999; }
+.meal-row.self-pay .meal-label::after { content: " (自理)"; font-weight: 400; font-size: 0.75rem; }
+
+/* ==================== DAY ALERTS ==================== */
+.day-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin: 12px 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.alert-info { background: rgba(201,169,110,0.1); border-left: 3px solid #c9a96e; }
+.alert-warning { background: rgba(255,180,50,0.1); border-left: 3px solid #ffb432; }
+.alert-tip { background: rgba(100,200,100,0.1); border-left: 3px solid #64c864; }
+.alert-icon { font-size: 1.1rem; flex-shrink: 0; }
+.alert-text { color: #ccc; }
+.day-cream .alert-text { color: #666; }
+
+/* ==================== VENUE DETAIL ==================== */
+.venue-detail { margin-top: 8px; overflow: hidden; }
+.venue-desc { color: #aaa; font-size: 0.85rem; line-height: 1.6; margin-bottom: 8px; word-break: break-word; }
+.venue-tips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tip-item {
+  background: rgba(201,169,110,0.1);
+  border: 1px solid rgba(201,169,110,0.2);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  color: #c9a96e;
+}
+
+/* ==================== SEC EXHIBITS CARD ==================== */
+.sec-exhibits-card {
+  background: linear-gradient(135deg, rgba(201,169,110,0.15), rgba(201,169,110,0.05));
+  border: 1px solid rgba(201,169,110,0.3);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px 0;
+}
+.exhibits-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.exhibits-icon { font-size: 2rem; }
+.exhibits-header strong { color: #c9a96e; font-size: 1.1rem; }
+.exhibits-header p { color: #aaa; font-size: 0.85rem; margin: 4px 0 0; }
+.exhibits-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.exhibit-tag {
+  background: rgba(201,169,110,0.1);
+  border: 1px solid rgba(201,169,110,0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: #c9a96e;
+}
+.exhibits-note { font-size: 0.8rem; color: #888; margin: 0; }
+
+/* ==================== BRAND SLOGAN ==================== */
+.brand-slogan {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.1rem;
+  color: #c9a96e;
+  text-align: center;
+  margin: 8px 0 32px;
+  font-style: italic;
+}
+
+/* ==================== ALT ITINERARY (OPTION B) ==================== */
+.alt-itinerary-section {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #f5efe6;
+  padding: 60px 20px;
+  border-top: 3px solid #c9a96e;
+}
+.alt-inner { max-width: 900px; margin: 0 auto; }
+.alt-subtitle { text-align: center; color: #c9a96e; font-size: 1rem; margin-bottom: 32px; }
+
+.compare-table { overflow-x: auto; margin: 24px 0; }
+.compare-table table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.compare-table th { background: rgba(201,169,110,0.15); color: #c9a96e; padding: 12px; text-align: left; }
+.compare-table td { padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.compare-table td:first-child { font-weight: 600; color: #c9a96e; white-space: nowrap; }
+.compare-table strong { color: #ffb432; }
+
+.transfer-options { margin: 40px 0; }
+.transfer-options h3 { color: #c9a96e; margin-bottom: 20px; }
+.transfer-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  position: relative;
+}
+.transfer-card.recommended {
+  border-color: #c9a96e;
+  background: rgba(201,169,110,0.08);
+}
+.transfer-badge {
+  position: absolute;
+  top: -10px;
+  right: 16px;
+  background: #c9a96e;
+  color: #1a1a2e;
+  padding: 2px 12px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.transfer-card strong { color: #f5efe6; font-size: 1rem; }
+.transfer-card p { color: #aaa; margin: 4px 0 12px; font-size: 0.85rem; }
+.transfer-detail { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+.transfer-detail span { background: rgba(201,169,110,0.1); padding: 4px 10px; border-radius: 16px; font-size: 0.75rem; color: #c9a96e; }
+.transfer-timeline { font-size: 0.8rem; color: #888; font-style: italic; }
+.transfer-itinerary {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: rgba(255,255,255,0.04);
+  border-left: 2px solid rgba(201,169,110,0.3);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.8rem;
+  color: rgba(245,239,230,0.65);
+  line-height: 1.8;
+  font-family: 'Noto Serif TC', serif;
+}
+.transfer-itinerary strong {
+  color: rgba(245,239,230,0.85);
+  font-size: 0.8rem;
+}
+
+.pokepark-intro {
+  background: rgba(255,203,5,0.08);
+  border: 1px solid rgba(255,203,5,0.2);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 32px 0;
+}
+.pokepark-intro h3 { color: #ffcb05; margin-bottom: 12px; }
+.pokepark-intro p { color: #ccc; line-height: 1.6; margin-bottom: 16px; }
+.pokepark-details { display: flex; flex-wrap: wrap; gap: 8px; }
+.detail-tag { background: rgba(255,203,5,0.1); border: 1px solid rgba(255,203,5,0.2); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; color: #ffcb05; }
+
+.sec-flex-note {
+  background: rgba(201,169,110,0.05);
+  border-left: 3px solid #c9a96e;
+  padding: 20px 24px;
+  margin: 24px 0;
+  border-radius: 0 8px 8px 0;
+}
+.sec-flex-note h3 { color: #c9a96e; margin-bottom: 8px; }
+.sec-flex-note p { color: #aaa; font-size: 0.85rem; margin-bottom: 12px; }
+.sec-flex-note ul { list-style: none; padding: 0; }
+.sec-flex-note li { padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.05); color: #ccc; font-size: 0.85rem; }
+
+@media (max-width: 768px) {
+  .alt-itinerary-section { padding: 40px 16px; }
+  .transfer-detail { flex-direction: column; gap: 6px; }
+  .pokepark-details { flex-direction: column; }
+  .compare-table table { font-size: 0.75rem; }
+  .compare-table th, .compare-table td { padding: 8px 6px; }
+}
+
+@media print {
+  .alt-itinerary-section {
+    background: #fff !important;
+    color: #000 !important;
+    padding: 30px 0;
+    border-top: 2px solid #999;
+  }
+  .alt-itinerary-section .compare-table th { background: #eee; color: #333; }
+  .alt-itinerary-section .compare-table td { color: #333; border-bottom-color: #ddd; }
+  .alt-itinerary-section .compare-table td:first-child { color: #555; }
+  .alt-itinerary-section .compare-table strong { color: #000; }
+  .transfer-card { background: #f9f9f9 !important; border-color: #ccc !important; }
+  .transfer-card strong, .transfer-card p { color: #333 !important; }
+  .transfer-detail span { background: #eee; color: #555; }
+  .transfer-timeline { color: #666; }
+  .pokepark-intro { background: #fffff0 !important; border-color: #ccc !important; }
+  .pokepark-intro h3 { color: #333 !important; }
+  .pokepark-intro p { color: #333 !important; }
+  .detail-tag { background: #eee !important; border-color: #ccc !important; color: #555 !important; }
+  .sec-flex-note { background: #f5f5f5 !important; border-left-color: #999 !important; }
+  .sec-flex-note h3 { color: #333 !important; }
+  .sec-flex-note p, .sec-flex-note li { color: #333 !important; }
+  .transfer-badge { background: #999 !important; color: #fff !important; }
+  .alt-subtitle { color: #555 !important; }
+  .transfer-options h3 { color: #333 !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== PWA INSTALL BANNER ==================== -->
+<div id="install-banner">
+  <span>加入主畫面，隨時查看行程</span>
+  <button class="install-btn" onclick="installApp()">安裝</button>
+  <button class="dismiss-btn" onclick="this.parentElement.style.display='none'">&#10005;</button>
+</div>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-logo">SEC Adventures</div>
+    <h1 class="hero-title">福井恐龍五日團</h1>
+    <p class="hero-subtitle">親子共遊 &times; 世界三大恐龍博物館</p>
+    <div class="hero-pills">
+      <span class="hero-pill">5天4夜</span>
+      <span class="hero-pill">日本福井 &rarr; 名古屋</span>
+      <span class="hero-pill">3-12歲親子</span>
+      <span class="hero-pill">SEC專業導覽</span>
+      <span class="hero-pill" style="background:rgba(212,165,116,0.25);border-color:var(--amber);color:var(--amber);font-weight:600;">每人約 NT$58,000 起（8月旺季）</span>
+    </div>
+    <div style="margin-top:32px;opacity:0;animation:fadeInUp 1s 1.1s forwards;">
+      <a href="#calc-reg" style="display:inline-block;background:var(--amber);color:var(--dark);font-family:'Noto Serif TC',serif;font-weight:600;padding:14px 36px;border-radius:100px;text-decoration:none;font-size:1rem;letter-spacing:1px;transition:transform 0.3s,box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(212,165,116,0.4)';" onmouseout="this.style.transform='';this.style.boxShadow='';">立即規劃行程</a>
+    </div>
+  </div>
+  <div class="hero-scroll" onclick="document.getElementById('intro').scrollIntoView({behavior:'smooth'})">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+  </div>
+</section>
+
+<!-- ==================== STICKY NAV ==================== -->
+<nav class="sticky-nav" id="stickyNav">
+  <div class="sticky-nav-inner">
+    <a href="#itinerary" class="nav-link active">行程總覽</a>
+    <a href="#calc-reg" class="nav-link">費用與報名</a>
+    <a href="#highlights" class="nav-link">知識亮點</a>
+    <a href="#travel-info" class="nav-link">旅遊資訊</a>
+    <a href="#about-sec" class="nav-link">Why SEC</a>
+  </div>
+</nav>
+
+<!-- ==================== INTRO ==================== -->
+<section class="intro-section" id="intro">
+  <div class="intro-inner">
+    <div class="intro-quote reveal">
+      帶孩子走進<br>真實的侏羅紀世界
+    </div>
+    <div class="intro-body reveal reveal-delay-1">
+      <p>這不是一般的旅行團。SEC 以知識設計結合真實場域，讓每一個停留點都成為親子共同探索的起點。</p>
+      <p>從世界三大恐龍博物館的震撼體驗，到親手挖掘億年化石的感動，每一刻都是無法複製的學習機會。</p>
+      <p>讓孩子帶著好奇出發，帶著知識回家。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PLAN SWITCHER (anchor only) ==================== -->
+<div id="planSwitcher"></div>
+
+
+<!-- ==================== DAY 1 ==================== -->
+<div class="day-section day-dark" id="itinerary">
+  <div class="day-inner">
+    <div class="day-split">
+      <div class="reveal">
+        <div style="position:relative;">
+          <div class="day-number">01</div>
+          <div class="day-label">Day One</div>
+          <h2 class="day-title" style="color:var(--text-light);">抵達福井・恐龍廣場</h2>
+          <p class="day-desc">踏上恐龍之城的第一步。從小松機場出發，包車 60 分鐘直達福井。抵達後先前往福井車站恐龍廣場，與會動會叫的等身大恐龍合影，再入住飯店，以一頓北陸特色料理為旅程揭幕。</p>
+          <div class="day-meals">
+            <div class="meal-row self-pay">
+              <span class="meal-label">早餐</span>
+              <span class="meal-detail">自理（飛機上或機場）</span>
+            </div>
+            <div class="meal-row self-pay">
+              <span class="meal-label">午餐</span>
+              <span class="meal-detail">自理（飛機上或機場輕食）</span>
+            </div>
+            <div class="meal-row">
+              <span class="meal-label">晚餐</span>
+              <span class="meal-detail">北陸特色料理 &mdash; &yen;2,500/人</span>
+            </div>
+          </div>
+          <div class="venue-detail" style="margin-top: 16px;">
+            <p class="venue-desc" style="color: #aaa;">一出福井車站就被三隻會動的巨大恐龍迎接！這些真實比例的機械恐龍會搖頭、甩尾、發出叫聲，其中福井盜龍是根據福井出土的化石復原的。廣場免費開放，是絕佳的拍照點。晚上恐龍會打燈，別有一番氣氛。</p>
+            <div class="venue-tips">
+              <span class="tip-item">&#127758; 免費參觀</span>
+              <span class="tip-item">&#128118; 戶外開放空間，下雨也能在車站屋簷下觀看</span>
+              <span class="tip-item">&#x1F409; 福井的應援寶可夢是快龍！福井駅東口有快龍＋ジャラランガ ポケふた，全縣 17 種不同設計</span>
+            </div>
+            <div style="margin-top:8px;display:flex;gap:8px;align-items:center;">
+              <img src="images/pokemon/pokefuta-fukui-station.jpg" alt="福井駅東口 快龍＋ジャランガ ポケふた" loading="lazy" style="width:80px;max-width:30%;border-radius:50%;border:2px solid rgba(255,255,255,0.15);">
+              <img src="images/pokemon/pokefuta-katsuyama.jpg" alt="勝山駅 快龍＋ガチゴラス＋アーケン ポケふた" loading="lazy" style="width:80px;max-width:30%;border-radius:50%;border:2px solid rgba(255,255,255,0.15);">
+              <span style="font-size:0.7rem;color:rgba(245,239,230,0.5);line-height:1.3;">左：福井駅<br>右：勝山駅（化石寶可夢版）</span>
+            </div>
+          </div>
+          <ul class="day-items-elegant">
+            <li><span>機場接送（小松&rarr;福井，60分鐘）</span><span class="item-price">含於包車費</span></li>
+            <li><span>福井車站恐龍廣場</span><span class="item-price">免費</span></li>
+            <li class="accommodation-li">
+              <span>住宿 Dormy Inn PREMIUM 福井（或同等級）</span>
+              <div class="accommodation-links">
+                <a href="https://dormy-hotels.com/dormyinn/hotels/fukui/" target="_blank" rel="noopener">Dormy Inn</a>
+                <a href="https://www.hotel-fujita.jp/fukui/" target="_blank" rel="noopener">Hotel Fujita</a>
+                <a href="https://www.google.com/maps/search/福井マンテンホテル駅前/" target="_blank" rel="noopener">Manten Hotel</a>
+              </div>
+              <div class="accommodation-features">
+                <span class="feat">&#x2668;&#xFE0F; 天然温泉 羽二重の湯</span>
+                <span class="feat">&#x1F35C; 免費宵夜拉麵</span>
+                <span class="feat">&#x1F6C1; 大浴場</span>
+                <span class="feat">&#x1F3E8; 福井車站步行2分鐘</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="day-image-wrapper">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Dinosaurs_outside_Echizen_Railway_platforms_at_Fukui_Station.jpg" alt="福井車站恐龍雕像" loading="lazy">
+        </div>
+        <div class="extra-photos" data-venue="fukui-station">
+          <div class="extra-photo-grid">
+            <img src="images/fukui-station/plaza-10.jpg" alt="夜晚打燈的三角龍" loading="lazy">
+            <img src="images/fukui-station/plaza-05.jpg" alt="夜晚的機械恐龍" loading="lazy">
+            <img src="images/fukui-station/plaza-08.jpg" alt="三角龍破牆壁畫" loading="lazy">
+            <img src="images/fukui-station/plaza-14.jpg" alt="恐龍博士雕像" loading="lazy">
+            <img src="images/fukui-station/plaza-06.jpg" alt="恐龍廣場夜景" loading="lazy">
+            <img src="images/fukui-station/plaza-09.jpg" alt="恐龍廣場" loading="lazy">
+          </div>
+          <div style="margin-top: 8px; display: flex; gap: 6px; overflow-x: auto; justify-content: center;">
+            <video src="images/fukui-station/video-01.mp4" poster="images/fukui-station/poster-01.jpg" style="width: 180px; aspect-ratio: 9/16; object-fit: cover; border-radius: 6px;" playsinline muted loop controls preload="metadata"></video>
+            <video src="images/fukui-station/video-02.mp4" poster="images/fukui-station/poster-02.jpg" style="width: 180px; aspect-ratio: 9/16; object-fit: cover; border-radius: 6px;" playsinline muted loop controls preload="metadata"></video>
+            <video src="images/fukui-station/video-03.mp4" poster="images/fukui-station/poster-03.jpg" style="width: 180px; aspect-ratio: 9/16; object-fit: cover; border-radius: 6px;" playsinline muted loop controls preload="metadata"></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== DAY 2 ==================== -->
+<div class="day-section venue-gallery-section">
+  <div class="venue-gallery-bg"></div>
+  <div class="venue-gallery-overlay"></div>
+  <div class="venue-gallery-content">
+    <div class="venue-gallery-title reveal">
+      <div class="day-number-inline">02</div>
+      <div class="day-label" style="text-align:center;">Day Two &mdash; 走進世界三大恐龍博物館</div>
+      <h2>恐龍博物館・化石挖掘</h2>
+    </div>
+    <div style="max-width: 800px; margin: 0 auto 24px; padding: 0 40px;">
+      <p style="font-family: 'Noto Serif TC', serif; color: rgba(245,239,230,0.8); text-align: center; margin-bottom: 24px; line-height: 1.8;">包車 30 分鐘前往勝山，展開一整天的恐龍探索。上午參觀恐龍博物館，下午前往野外恐龍博物館進行化石實地開採。</p>
+      <div class="day-meals">
+        <div class="meal-row">
+          <span class="meal-label">早餐</span>
+          <span class="meal-detail">飯店內自助早餐（含在住宿費中）</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">午餐</span>
+          <span class="meal-detail">DINO CAFE 恐龍特餐（13種主餐可選）&mdash; 含在團費</span>
+        </div>
+        <div class="meal-row self-pay">
+          <span class="meal-label">晚餐</span>
+          <span class="meal-detail">自理 &mdash; 推薦福井車站周邊餐廳 <small>（約 &yen;1,000-3,000/人）</small></span>
+        </div>
+      </div>
+    </div>
+    <div class="venue-scroll-container">
+      <div class="venue-scroll-track">
+
+        <!-- Card: Dinosaur Museum -->
+        <div class="venue-card reveal">
+          <img class="venue-card-photo" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Fukui_Prefectural_Dinosaur_Museum_20231217.jpg" alt="福井縣立恐龍博物館" loading="lazy">
+          <div class="venue-card-body">
+            <div class="venue-card-name">恐龍博物館</div>
+            <div class="venue-card-desc">世界三大恐龍博物館之一，2023 年全新改裝，超過 50 具恐龍全身骨骼。</div>
+            <div class="venue-detail">
+              <p class="venue-desc">坐落在恐龍化石出土最密集的勝山市，這座銀色巨蛋外型的博物館收藏超過 50 具完整恐龍骨架。從入口搭乘手扶梯直達地底展廳的那一刻，彷彿穿越時光回到白堊紀。館內的機械暴龍會眨眼、呼吸，逼真程度讓大人小孩都驚呼連連。</p>
+              <div class="venue-tips">
+                <span class="tip-item">&#9201; 建議停留 3-4 小時</span>
+                <span class="tip-item">&#127835; 館內 DINO CAFE 恐龍特餐必吃（13種主餐）</span>
+                <span class="tip-item">&#128118; 推車可入場，3歲以下免費</span>
+                <span class="tip-item">&#129430; 常設展：超過 50 具恐龍全身骨骼，機械暴龍會眨眼呼吸</span>
+                <span class="tip-item">&#127916; 3面ダイノシアター：高 9m &times; 寬 48m 巨幕恐龍 CG 映像（含在門票中）</span>
+              </div>
+            </div>
+            <div class="venue-card-price">大人 &yen;1,000 / 小孩 &yen;500 <span class="included-tag">已含於團費</span></div>
+            <div class="venue-card-links">
+              <a class="venue-card-link" href="https://www.dinosaur.pref.fukui.jp/" target="_blank" rel="noopener">官方網站</a>
+              <a class="venue-card-link" href="https://www.google.com/maps/search/福井県立恐竜博物館/" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+            <div class="extra-photos" data-venue="fukui-dinosaur-museum">
+              <div class="extra-photo-grid">
+                <img src="images/museum/museum-04.jpg" alt="孩子們仰望巨大恐龍骨架" loading="lazy">
+                <img src="images/museum/museum-new-01.jpg" alt="異齒龍骨架" loading="lazy">
+                <img src="images/museum/museum-new-04.jpg" alt="恐龍骨架全身" loading="lazy">
+                <img src="images/museum/museum-02.jpg" alt="恐龍博物館展廳" loading="lazy">
+                <img src="images/museum/museum-new-06.jpg" alt="異特龍爪化石" loading="lazy">
+                <img src="images/museum/museum-new-05.jpg" alt="博物館展品" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card: Fossil Dig -->
+        <div class="venue-card reveal reveal-delay-1">
+          <img class="venue-card-photo" src="images/fossil-dig/outdoor-museum-01.jpg" alt="野外恐龍博物館 — 實際化石開採地點" loading="lazy">
+          <div class="venue-card-body">
+            <div class="venue-card-name">野外恐龍博物館 + 化石實地開採</div>
+            <div class="venue-card-desc">在真實挖掘場地親手敲出億年化石，體驗古生物學家的日常</div>
+            <div class="venue-detail">
+              <p class="venue-desc">這不是模擬體驗，而是在恐龍化石實際出土的岩層旁進行真正的挖掘。每位參加者會拿到護目鏡和地質槌，在指導員帶領下敲開 1 億 2 千萬年前的岩石。運氣好的話，你可能會挖到植物化石、貝類化石，甚至恐龍骨頭碎片！挖到的化石可以帶回家。</p>
+              <div class="venue-tips">
+                <span class="tip-item">&#128197; 需預約，暑假期間常額滿</span>
+                <span class="tip-item">&#128086; 建議穿不怕髒的衣服和包頭鞋</span>
+                <span class="tip-item">&#128118; 6歲以上可獨立參加，6歲以下需家長協助</span>
+                <span class="tip-item">&#9888;&#65039; 建議 4 歲以上參加</span>
+              </div>
+            </div>
+            <div class="venue-card-price">大人 &yen;1,300 / 小孩 &yen;650（未就學兒免費）<span class="included-tag">已含於團費</span></div>
+            <div class="venue-card-links">
+              <a class="venue-card-link" href="https://www.dinosaur.pref.fukui.jp/event/fossil.html" target="_blank" rel="noopener">官方網站</a>
+              <a class="venue-card-link" href="https://www.google.com/maps/search/野外恐竜博物館/" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+            <div class="extra-photos" data-venue="fossil-dig">
+              <div class="extra-photo-grid">
+                <img src="images/fossil-dig/bus-fukuititan.jpg" alt="藍色福井巨龍號（フクイティタン）專屬接駁車" loading="lazy">
+                <img src="images/fossil-dig/bus-fukuiraptor.jpg" alt="黃色福井盜龍號（フクイラプトル）專屬接駁車" loading="lazy">
+                <img src="images/fossil-dig/outdoor-official.jpg" alt="野外恐龍博物館官方資料" loading="lazy">
+                <img src="images/fossil-dig/outdoor-museum-01.jpg" alt="野外實際開採地點 — 恐龍就在這邊發現的" loading="lazy">
+                <img src="images/fossil-dig/outdoor-museum-02.jpg" alt="小心恐龍出沒！" loading="lazy">
+                <img src="images/fossil-dig/outdoor-museum-03.jpg" alt="恐龍腳印化石" loading="lazy">
+                <img src="images/fossil-dig/fossil-01.jpg" alt="孩子戴護目鏡敲化石" loading="lazy">
+                <img src="images/fossil-dig/fossil-02.jpg" alt="化石挖掘體驗" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Day 2 details -->
+    <div style="max-width: 800px; margin: 0 auto; padding: 0 40px;">
+      <ul class="day-items-elegant reveal" style="color: var(--text-light);">
+        <li><span>包車（福井&rarr;勝山，30分鐘）</span><span class="item-price" style="color:rgba(245,239,230,0.5);">含於包車費</span></li>
+        <li><span>手套</span><span class="item-price" style="color:rgba(245,239,230,0.5);">大人 &yen;200 / 小孩 &yen;200</span></li>
+        <li class="accommodation-li">
+          <span>住宿 Dormy Inn PREMIUM 福井（或同等級）</span>
+          <div class="accommodation-links">
+            <a href="https://dormy-hotels.com/dormyinn/hotels/fukui/" target="_blank" rel="noopener">Dormy Inn</a>
+            <a href="https://www.hotel-fujita.jp/fukui/" target="_blank" rel="noopener">Hotel Fujita</a>
+            <a href="https://www.google.com/maps/search/福井マンテンホテル駅前/" target="_blank" rel="noopener">Manten Hotel</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div style="max-width: 800px; margin: 24px auto 0; padding: 0 40px;">
+      <div class="day-alert alert-info">
+        <span class="alert-icon">&#128161;</span>
+        <span class="alert-text">博物館內溫度較低（約 18-20&deg;C），建議攜帶薄外套</span>
+      </div>
+      <div class="day-alert alert-warning">
+        <span class="alert-icon">&#9888;&#65039;</span>
+        <span class="alert-text">化石挖掘體驗需預約且有年齡限制（建議 4 歲以上），請在報名時告知孩子年齡</span>
+      </div>
+      <div class="day-alert alert-warning">
+        <span class="alert-icon">&#9728;&#65039;</span>
+        <span class="alert-text">8 月戶外氣溫可達 35&deg;C 以上。化石挖掘為半戶外活動，建議攜帶防曬用品和充足飲水</span>
+      </div>
+      <div class="day-alert alert-info">
+        <span class="alert-icon">&#128197;</span>
+        <span class="alert-text">恐龍博物館 8 月暑假期間無休，延長開放至 18:00（最後入館 17:30）</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== DAY 3 ==================== -->
+<div class="day-section venue-gallery-section">
+  <div class="venue-gallery-bg"></div>
+  <div class="venue-gallery-overlay"></div>
+  <div class="venue-gallery-content">
+    <div class="venue-gallery-title reveal">
+      <div class="day-number-inline">03</div>
+      <div class="day-label" style="text-align:center;">Day Three &mdash; 超限定恐龍列車 + 再探博物館</div>
+      <h2>恐龍列車・森林冒險・移動名古屋</h2>
+    </div>
+    <div style="max-width: 800px; margin: 0 auto 24px; padding: 0 40px;">
+      <p style="font-family: 'Noto Serif TC', serif; color: rgba(245,239,230,0.8); text-align: center; margin-bottom: 24px; line-height: 1.8;">上午搭乘超限定恐龍列車（暑假每日一班！）前往勝山，第二次深度探索恐龍博物館超大巨蛋型展廳，再到恐龍森林大冒險盡情放電。傍晚包車 150 分鐘前往名古屋。</p>
+      <div class="day-meals" style="text-align: left;">
+        <div class="meal-row">
+          <span class="meal-label">早餐</span>
+          <span class="meal-detail">飯店內自助早餐（含在住宿費中）</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">午餐</span>
+          <span class="meal-detail">特製恐龍午餐 &mdash; &yen;2,000/人</span>
+        </div>
+        <div class="meal-row self-pay">
+          <span class="meal-label">晚餐</span>
+          <span class="meal-detail">自理 &mdash; 推薦：味仙台灣拉麵、矢場とん味噌豬排、山本屋味噌煮込烏龍麵 <small>（約 &yen;1,000-3,000/人）</small></span>
+        </div>
+      </div>
+    </div>
+    <div class="venue-scroll-container">
+      <div class="venue-scroll-track">
+
+        <!-- Card: Dino Train -->
+        <div class="venue-card reveal">
+          <img class="venue-card-photo" src="images/dino-train/train-car1.jpg" alt="恐龍列車 — 侏羅紀車廂" loading="lazy">
+          <div class="venue-card-body">
+            <div class="venue-card-name">恐龍列車（超限定！）</div>
+            <div class="venue-card-desc">搭乘恐龍主題列車前往博物館，車內恐龍裝飾與小禮物讓旅程從出發就充滿驚奇</div>
+            <div class="venue-detail">
+              <p class="venue-desc">這輛全車彩繪恐龍的列車是福井的招牌體驗。車廂內裝飾著恐龍模型和化石展示，座位上有恐龍腳印圖案。車上會發放恐龍列車專屬紀念品和車票（可收藏）。從福井車站到勝山約 1 小時車程，沿途經過田園風光，是孩子們最期待的環節之一。暑假每日一班，非常珍貴！</p>
+              <div class="venue-tips">
+                <span class="tip-item">&#128197; 暑假每日一班（09:35 發車），需提前 60 天預約</span>
+                <span class="tip-item">&#128186; 建議提前預約座位</span>
+                <span class="tip-item">&#128118; 車廂有暖氣/冷氣，空間寬敞，有洗手間</span>
+                <span class="tip-item">&#x1F409; 勝山站前有快龍 ポケふた — 搭配的是化石寶可夢ガチゴラス和アーケン，跟恐龍博物館超搭！</span>
+              </div>
+              <div style="margin-top:8px;">
+                <img src="images/pokemon/pokefuta-katsuyama.jpg" alt="勝山駅 快龍＋ガチゴラス＋アーケン ポケふた" loading="lazy" style="width:90px;max-width:30%;border-radius:50%;border:2px solid rgba(255,255,255,0.15);">
+              </div>
+            </div>
+            <div class="venue-card-price">大人 &yen;4,900 / 小孩 &yen;3,500（含博物館）<span class="included-tag">已含於團費</span></div>
+            <div class="venue-card-links">
+              <a class="venue-card-link" href="https://www.echizen-tetudo.co.jp/dino-train/" target="_blank" rel="noopener">官方網站</a>
+              <a class="venue-card-link" href="https://www.google.com/maps/search/勝山駅/" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+            <div class="extra-photos" data-venue="dino-train">
+              <div class="extra-photo-grid">
+                <img src="images/dino-train/train-car2.jpg" alt="化石發掘車廂" loading="lazy">
+                <img src="images/dino-train/train-attendant.jpg" alt="探險家裝扮的列車員" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card: Museum 2nd Visit -->
+        <div class="venue-card reveal reveal-delay-1">
+          <img class="venue-card-photo" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Fukui_Prefectural_Dinosaur_Museum_20231217.jpg" alt="恐龍博物館（第二次深度探索）" loading="lazy">
+          <div class="venue-card-body">
+            <div class="venue-card-name">恐龍博物館（第二次深度探索）</div>
+            <div class="venue-card-desc">超大巨蛋型展廳，第二天帶著昨天的問題再來一次，發現更多細節</div>
+            <div class="venue-detail">
+              <p class="venue-desc">經過第一天的震撼體驗，今天帶著更多問題重返博物館。SEC 老師會引導孩子觀察前一天可能錯過的細節，搭配 SEC 隨行教具進行實物比對教學。巨蛋型展廳的空間感讓人驚嘆，兩次參觀才能真正看透這座世界級博物館。</p>
+              <div class="venue-tips">
+                <span class="tip-item">&#129460; SEC 老師搭配隨行教具進行深度導覽</span>
+                <span class="tip-item">&#9201; 建議停留 2-3 小時</span>
+              </div>
+            </div>
+            <div class="venue-card-price">已含於恐龍列車套票 <span class="included-tag">已含於團費</span></div>
+            <div class="venue-card-links">
+              <a class="venue-card-link" href="https://www.dinosaur.pref.fukui.jp/" target="_blank" rel="noopener">官方網站</a>
+              <a class="venue-card-link" href="https://www.google.com/maps/search/福井県立恐竜博物館/" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+            <div class="extra-photos">
+              <div class="extra-photo-grid">
+                <img src="images/dino-forest/forest-01.jpg" alt="恐龍博物館前團體合照" loading="lazy">
+                <img src="images/museum/museum-theater.jpg" alt="3面ダイノシアター巨幕恐龍影廳" loading="lazy">
+                <img src="images/museum/museum-new-03.jpg" alt="菊石化石展品" loading="lazy">
+                <img src="images/museum/museum-06.jpg" alt="小孩觀察恐龍模型" loading="lazy">
+                <img src="images/museum/museum-01.jpg" alt="親子觀察翼龍骨架" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card: Dino Park / Forest Adventure -->
+        <div class="venue-card reveal reveal-delay-2">
+          <img class="venue-card-photo" src="images/dino-forest/dinopark-forest.jpg" alt="恐龍森林大冒險（かつやまディノパーク）" loading="lazy">
+          <div class="venue-card-body">
+            <div class="venue-card-name">恐龍森林大冒險</div>
+            <div class="venue-card-desc">勝山恐龍公園，廣大的戶外空間讓孩子自由探索恐龍世界</div>
+            <div class="venue-detail">
+              <p class="venue-desc">在恐龍博物館旁的這座公園裡，孩子們可以在恐龍森林中探險、挑戰恐龍迷宮、在遊樂場攀爬。公園內有等比例的恐龍模型散布在樹林間，走著走著突然遇到一隻暴龍的感覺非常刺激。這是消耗小孩體力的絕佳場所。</p>
+              <div class="venue-tips">
+                <span class="tip-item">&#128176; 平日：大人 &yen;1,000 / 小孩 &yen;800｜假日：大人 &yen;1,200 / 小孩 &yen;1,000</span>
+                <span class="tip-item">&#127807; 迷宮和遊樂場可無限次遊玩</span>
+                <span class="tip-item">&#128118; 有廁所和飲水機，地面平坦，推車可通行</span>
+              </div>
+            </div>
+            <div class="venue-card-price">大人 &yen;1,000~1,200 / 小孩 &yen;800~1,000（2歲以下免費）<span class="included-tag">已含於團費</span></div>
+            <div class="venue-card-links">
+              <a class="venue-card-link" href="https://www.dinopark.jp/" target="_blank" rel="noopener">官方網站</a>
+              <a class="venue-card-link" href="https://www.google.com/maps/search/かつやまディノパーク/" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+            <div class="extra-photos">
+              <div class="extra-photo-grid">
+                <img src="images/dino-forest/dinopark-dsc02.jpg" alt="親子走向森林中的恐龍模型" loading="lazy">
+                <img src="images/dino-forest/dinopark-dsc03.jpg" alt="森林步道旁的肉食恐龍" loading="lazy">
+                <img src="images/dino-forest/dinopark-maze.jpg" alt="恐竜迷路（Mirror Labyrinth）" loading="lazy">
+                <img src="images/dino-forest/dinopark-gaogao.jpg" alt="ガオガオひろば迷你高爾夫" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SEC Exhibits Card (moved from Day 2) -->
+    <div style="max-width: 800px; margin: 0 auto; padding: 0 40px;">
+      <div class="sec-exhibits-card reveal">
+        <div class="exhibits-header">
+          <span class="exhibits-icon">&#129460;</span>
+          <div>
+            <strong>SEC 恐龍展品一起隨行！</strong>
+            <p>不只看得到，還摸得到 &mdash; 近距離接觸真實化石</p>
+          </div>
+        </div>
+        <div class="exhibits-grid">
+          <span class="exhibit-tag">&#129429; 阿馬加龍</span>
+          <span class="exhibit-tag">&#129430; 三角龍</span>
+          <span class="exhibit-tag">&#129430; 暴龍牙齒</span>
+          <span class="exhibit-tag">&#128026; 三葉蟲</span>
+          <span class="exhibit-tag">&#129413; 翼龍頭</span>
+          <span class="exhibit-tag">&#127807; 海百合莖</span>
+          <span class="exhibit-tag">&#129424; 麒麟蝦</span>
+          <span class="exhibit-tag">&#128142; 天然磁石</span>
+          <span class="exhibit-tag">&#129704; 火成岩</span>
+          <span class="exhibit-tag">&#129463; 暴齒龍牙齒</span>
+          <span class="exhibit-tag">&#129460; 棘龍爪</span>
+          <span class="exhibit-tag">&#128026; 喇叭角石</span>
+          <span class="exhibit-tag">&#128026; 菊石</span>
+          <span class="exhibit-tag">&#128230; 摩洛哥化石標本箱</span>
+        </div>
+        <p class="exhibits-note">SEC 老師隨團攜帶 14 種化石/模型實物教具，配合博物館展示進行實物教學</p>
+      </div>
+    </div>
+
+    <!-- Route viz: Evening move to Nagoya -->
+    <div style="max-width: 800px; margin: 32px auto 0; padding: 0 40px;">
+      <div class="route-viz reveal" style="justify-content: center;">
+        <div class="route-city">
+          <div class="route-city-name" style="color: #fff;">福井</div>
+          <div class="route-city-sub" style="color: rgba(245,239,230,0.5);">Fukui</div>
+        </div>
+        <div class="route-line">
+          <div class="route-dash"></div>
+          <div class="route-badge">傍晚包車 150 分鐘</div>
+          <div class="route-dash"></div>
+        </div>
+        <div class="route-city">
+          <div class="route-city-name" style="color: #fff;">名古屋</div>
+          <div class="route-city-sub" style="color: rgba(245,239,230,0.5);">Nagoya</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 3 details -->
+    <div style="max-width: 800px; margin: 0 auto; padding: 0 40px;">
+      <ul class="day-items-elegant reveal" style="color: var(--text-light);">
+        <li><span>恐龍列車+博物館套票</span><span class="item-price" style="color:rgba(245,239,230,0.5);">大人 &yen;4,900 / 小孩 &yen;3,500</span></li>
+        <li><span>傍晚包車（福井&rarr;名古屋，150分鐘）</span><span class="item-price" style="color:rgba(245,239,230,0.5);">含於包車費</span></li>
+        <li class="accommodation-li">
+          <span>住宿 名古屋 Dormy Inn PREMIUM 名古屋榮（或同等級）</span>
+          <div class="accommodation-links">
+            <a href="https://www.google.com/maps/search/ドーミーインPREMIUM名古屋栄/" target="_blank" rel="noopener">Dormy Inn</a>
+            <a href="https://www.google.com/maps/search/ダイワロイネットホテル名古屋太閤通口/" target="_blank" rel="noopener">Daiwa Roynet</a>
+            <a href="https://www.vessel-hotel.jp/campana/nagoya/" target="_blank" rel="noopener">Vessel Hotel</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div style="max-width: 800px; margin: 24px auto 0; padding: 0 40px;">
+      <div class="day-alert alert-warning">
+        <span class="alert-icon">&#9888;&#65039;</span>
+        <span class="alert-text">恐龍列車暑假期間每日一班（09:35 福井發車），需提前 60 天預約</span>
+      </div>
+      <div class="day-alert alert-info">
+        <span class="alert-icon">&#128161;</span>
+        <span class="alert-text">福井至名古屋車程約 150 分鐘，中途會在服務區休息。車上備有兒童活動包（著色本+恐龍貼紙）</span>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- /Day 3 -->
+
+<!-- ==================== DAY 4 ==================== -->
+<div class="day-section day-dark" style="background: #16222a;">
+  <div class="day-inner">
+    <div class="day-split reverse">
+      <div class="reveal">
+        <div class="day-image-wrapper">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Nagoya_City_Science_Museum-March_2012.jpg" alt="名古屋市科學館" loading="lazy">
+        </div>
+        <div class="extra-photos" data-venue="nagoya-science-museum">
+          <div class="extra-photo-grid">
+            <img src="images/nagoya-science/nagoya-01.jpg" alt="名古屋科學館恐龍骨架" loading="lazy">
+            <img src="images/nagoya-science/nagoya-02.jpg" alt="科學館展品" loading="lazy">
+            <img src="images/nagoya-science/nagoya-03.jpg" alt="科學館內部" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div style="position:relative;">
+          <div class="day-number" style="color: var(--text-light);">04</div>
+          <div class="day-label">Day Four</div>
+          <h2 class="day-title" style="color:var(--text-light);">名古屋科學館・SEC 策展實習生</h2>
+          <p class="day-desc">小朋友專屬的科學探索日。上午參觀名古屋市科學館，下午進行 SEC 特別課程：恐龍博物館策展實習生，讓孩子動手調查化石、了解地層、製作專屬展示盒。</p>
+          <div class="day-meals">
+            <div class="meal-row">
+              <span class="meal-label">早餐</span>
+              <span class="meal-detail">飯店內自助早餐（含在住宿費中）</span>
+            </div>
+            <div class="meal-row">
+              <span class="meal-label">午餐</span>
+              <span class="meal-detail">日式便當 &mdash; &yen;1,500/人</span>
+            </div>
+            <div class="meal-row self-pay">
+              <span class="meal-label">晚餐</span>
+              <span class="meal-detail">自理 &mdash; 名古屋榮町商圈 <small>（約 &yen;1,000-3,000/人）</small></span>
+            </div>
+          </div>
+          <ul class="day-items-elegant">
+            <li><span>名古屋市科學館</span><span class="item-price">大人 &yen;800 / 小孩 &yen;0</span></li>
+            <li><span>SEC 特別課程：恐龍博物館策展實習生</span><span class="item-price included-tag">已含於團費</span></li>
+            <li class="accommodation-li">
+              <span>住宿 名古屋 Dormy Inn PREMIUM 名古屋榮（或同等級）</span>
+              <div class="accommodation-links">
+                <a href="https://www.google.com/maps/search/ドーミーインPREMIUM名古屋栄/" target="_blank" rel="noopener">Dormy Inn</a>
+                <a href="https://www.google.com/maps/search/ダイワロイネットホテル名古屋太閤通口/" target="_blank" rel="noopener">Daiwa Roynet</a>
+                <a href="https://www.vessel-hotel.jp/campana/nagoya/" target="_blank" rel="noopener">Vessel Hotel</a>
+              </div>
+            </li>
+          </ul>
+          <div style="margin-top: 16px; padding: 16px; background: rgba(255,255,255,0.06); border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+            <p style="font-family: 'Noto Serif TC', serif; font-size: 0.9rem; color: var(--amber); font-weight: 600; margin-bottom: 8px;">SEC 特別課程內容：</p>
+            <ul style="list-style: none; padding: 0; font-family: 'Noto Serif TC', serif; font-size: 0.85rem; color: rgba(245,239,230,0.8); line-height: 2;">
+              <li>&#128270; 調查檢索第三天找到的化石</li>
+              <li>&#127758; 了解日本地層與古生態</li>
+              <li>&#128230; 製作專屬化石展示盒</li>
+            </ul>
+            <div class="extra-photo-grid" style="margin-top: 12px;">
+              <img src="images/sec-course/sec-01.jpg" alt="SEC 課程 — 化石鑑定" loading="lazy">
+              <img src="images/sec-course/sec-02.jpg" alt="SEC 課程 — 化石鑑定" loading="lazy">
+              <img src="images/sec-course/sec-03.jpg" alt="SEC 課程 — 化石鑑定" loading="lazy">
+              <img src="images/sec-course/sec-04.jpg" alt="SEC 課程 — 彩繪雙冠龍" loading="lazy">
+              <img src="images/sec-course/sec-05.jpg" alt="SEC 課程 — 彩繪雙冠龍" loading="lazy">
+            </div>
+          </div>
+          <div class="venue-detail" style="margin-top: 16px;">
+            <p class="venue-desc" style="color: #aaa;">外觀就是一個巨大的銀色球體，裡面是直徑 35 公尺的天文館 &mdash; 世界最大。科學館共 6 層，從物理、化學到生命科學都有互動展示。最受歡迎的是零下 30 度的極地體驗室和人工龍捲風演示。親子一起動手做實驗，是名古屋必訪的親子景點。</p>
+            <div class="venue-tips">
+              <span class="tip-item">&#9201; 天文館場次有限，建議一開館就去排隊</span>
+              <span class="tip-item">&#127915; 小學生以下免費</span>
+              <span class="tip-item">&#128118; 全館有電梯，嬰兒休息室在2樓</span>
+            </div>
+          </div>
+          <div style="margin-top: 20px;">
+            <a class="venue-card-link" href="https://www.ncsm.city.nagoya.jp/" target="_blank" rel="noopener" style="color: var(--amber);">官方網站</a>
+            <span style="margin: 0 8px; color: rgba(255,255,255,0.2);">|</span>
+            <a class="venue-card-link" href="https://www.google.com/maps/search/名古屋市科学館/" target="_blank" rel="noopener" style="color: var(--amber);">Google Maps</a>
+          </div>
+          <div class="day-alert alert-info" style="margin-top: 16px;">
+            <span class="alert-icon">&#128161;</span>
+            <span class="alert-text">天文館場次有限，我們會優先安排上午第一場</span>
+          </div>
+          <div class="day-alert alert-info" style="margin-top: 0;">
+            <span class="alert-icon">&#128197;</span>
+            <span class="alert-text">名古屋市科學館開放時間 9:30-17:00，週一及第三個週五休館（我們安排在週日，確認開館）</span>
+          </div>
+          <div class="day-alert alert-tip" style="margin-top: 0;">
+            <span class="alert-icon">&#127860;</span>
+            <span class="alert-text">晚餐自理推薦（榮町商圈）：名古屋三大名物 &mdash; 味噌豬排（矢場とん）、鰻魚飯三吃（蓬萊軒）、台灣拉麵（味仙）</span>
+          </div>
+          <div class="day-alert alert-tip" style="margin-top: 0;">
+            <span class="alert-icon">&#x1F3AE;</span>
+            <span class="alert-text">寶可夢迷必逛！寶可夢中心 Nagoya 就在飯店附近的名古屋 PARCO 東館 2F（2024 年擴大 1.6 倍重新開幕，10:00-21:00），晚餐前後順路逛，限定商品超好買。</span>
+          </div>
+          <div style="margin-top:8px;padding:0 16px;">
+            <img src="images/pokemon/pokecen-nagoya.jpg" alt="寶可夢中心 Nagoya" loading="lazy" style="width:100%;max-width:360px;border-radius:8px;display:block;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- /Day 4 -->
+
+<!-- ==================== DAY 5 ==================== -->
+<div class="day-section day-cream">
+  <div class="day-inner" style="text-align: center;">
+    <div class="reveal">
+      <div class="day-label" style="margin-bottom: 12px;">Day Five &mdash; 返程</div>
+      <h2 class="day-title" style="font-size: clamp(1.5rem, 3vw, 2.2rem); color: var(--text-dark);">帶著滿滿的回憶和知識回家</h2>
+      <p style="font-family: 'Noto Serif TC', serif; color: #777; max-width: 500px; margin: 0 auto 32px; line-height: 1.8;">飯店早餐後整理行囊，車程 40 分鐘前往中部國際機場。五天的旅程畫下句點，但親子共同探索的記憶將成為最珍貴的禮物。</p>
+      <div class="day-meals" style="max-width: 500px; margin: 0 auto 24px; text-align: left;">
+        <div class="meal-row">
+          <span class="meal-label">早餐</span>
+          <span class="meal-detail">飯店內自助早餐（含在住宿費中）</span>
+        </div>
+        <div class="meal-row self-pay">
+          <span class="meal-label">午餐</span>
+          <span class="meal-detail">自理（機場自行用餐）</span>
+        </div>
+        <div class="meal-row self-pay">
+          <span class="meal-label">晚餐</span>
+          <span class="meal-detail">溫暖的家</span>
+        </div>
+      </div>
+      <ul class="day-items-elegant" style="max-width: 500px; margin: 0 auto; text-align: left;">
+        <li><span>機場接送（車程 40 分鐘&rarr;中部國際機場）</span><span class="item-price">含於包車費</span></li>
+        <li><span>水和點心</span><span class="item-price included-tag">已含於團費</span></li>
+      </ul>
+      <p style="margin-top: 16px; font-family: 'Noto Serif TC', serif; font-size: 0.8rem; color: var(--text-muted);">* 機票不含在團費內</p>
+    </div>
+  </div>
+</div>
+<!-- /Day 5 -->
+<section class="options-section">
+  <div class="options-inner">
+    <div class="section-header reveal">
+      <div class="label">Experiences</div>
+      <h2 style="color: var(--text-dark);">自選體驗</h2>
+    </div>
+    <div class="options-grid">
+
+      <!-- Workshop -->
+      <div class="option-card reveal reveal-delay-1" data-option="fossilResearch" onclick="toggleOptionCard(this)">
+        <img class="option-card-photo" src="https://www.dinosaur.pref.fukui.jp/event/fossilimg/image_lab2.jpg" alt="化石研究體驗" loading="lazy" onerror="this.style.display='none'">
+        <div class="option-card-status" style="display:none;">已選擇</div>
+        <div class="option-card-glass">
+          <div class="option-card-top">
+            <span class="option-card-name">化石研究體驗</span>
+            <label class="toggle-switch" onclick="event.stopPropagation()">
+              <input type="checkbox" onchange="toggleOption(this)">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="option-card-desc">博物館內專業 Lab 體驗：化石クリーニング（專業工具清理化石）/ T.rex 頭骨復元（組裝暴龍頭骨）/ CT 化石觀察。約 60 分鐘，需預約</div>
+          <div class="option-card-prices">
+            <span>大人 +&yen;1,100</span>
+            <span>小孩 +&yen;550</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 芝政世界-恐竜の森 -->
+      <div class="option-card reveal reveal-delay-2" data-option="shibamasa" onclick="toggleOptionCard(this)">
+        <img class="option-card-photo" src="images/dino-forest/forest-02.jpg" alt="芝政世界-恐竜の森" loading="lazy" style="object-position: center 40%;">
+        <div class="option-card-status" style="display:none;">已選擇</div>
+        <div class="option-card-glass">
+          <div class="option-card-top">
+            <span class="option-card-name">芝政世界 &mdash; 恐竜の森</span>
+            <label class="toggle-switch" onclick="event.stopPropagation()">
+              <input type="checkbox" onchange="toggleOption(this)">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="option-card-desc">位於福井坂井市的大型度假樂園。8 月期間僅販售スーパーパスポート（入場+全設施遊び放題），含恐竜の森、滑水道、海盜船等。適合半日遊</div>
+          <div class="option-card-prices">
+            <span>大人 +&yen;4,500</span>
+            <span>小孩 +&yen;3,300</span>
+            <span style="font-size:0.75rem;color:rgba(245,239,230,0.5);width:100%;">＊非預定行程點，門票及額外交通費另計</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 東尋坊-地質調查 -->
+      <div class="option-card reveal reveal-delay-3" data-option="tojinbo" onclick="toggleOptionCard(this)">
+        <img class="option-card-photo" src="images/misc/tojinbo-new.jpg" alt="東尋坊柱狀節理" loading="lazy">
+        <div class="option-card-status" style="display:none;">已選擇</div>
+        <div class="option-card-glass">
+          <div class="option-card-top">
+            <span class="option-card-name">東尋坊 &mdash; SEC 地質調查</span>
+            <label class="toggle-switch" onclick="event.stopPropagation()">
+              <input type="checkbox" onchange="toggleOption(this)">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="option-card-desc">日本國家天然紀念物，世界三大奇勝之一。柱狀節理的壯觀岩壁是天然的地質教室。SEC 老師現場帶領觀察火成岩、柱狀節理的形成原理，結合恐龍時代的地質變動</div>
+          <div class="option-card-prices">
+            <span>免費參觀（需安排交通）</span>
+            <span style="font-size:0.75rem;color:rgba(245,239,230,0.5);width:100%;">＊非預定行程點，額外交通費另計</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== INTERACTIVE TRIP CONFIGURATOR + REGISTRATION ==================== -->
+<section class="calc-reg-section" id="calc-reg">
+  <div class="calc-inner">
+
+    <!-- ===== CONFIGURATOR ===== -->
+    <div class="configurator">
+      <h2>打造你的恐龍之旅</h2>
+      <p>選擇日期和人數，即時查看費用</p>
+
+      <!-- Step 1: 出發日期與人數 -->
+      <div class="config-step">
+        <h3>① 出發日期與人數</h3>
+
+        <div class="config-row">
+          <label id="departureDateLabel">出發梯次（5天4夜，含週末）</label>
+          <div class="pill-selector pill-selector-vertical" id="departureDateSelector">
+            <!-- 動態生成 -->
+          </div>
+          <span class="config-hint">所有梯次皆為週四出發、週一回程，搭配週末只需請假 3 天</span>
+        </div>
+
+        <div class="config-row" style="flex-direction: column; align-items: stretch;">
+          <label style="margin-bottom: 12px;">房間配置</label>
+          <div id="roomsContainer">
+            <!-- 動態生成的房間卡片 -->
+          </div>
+          <button class="add-room-btn" onclick="addRoom()">+ 新增房間</button>
+          <span class="config-hint" style="padding-left: 0; margin-top: 8px;">每間房最多入住 4 人（依飯店規定）。小孩年齡影響計費方式。</span>
+        </div>
+      </div>
+
+      <!-- Step 2: 行程客製 -->
+      <div class="config-step">
+        <h3>② 選擇你想要的行程</h3>
+        <p class="config-hint">核心行程已包含，加選項目會即時更新費用</p>
+
+        <!-- 核心行程（不可取消）-->
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已包含</div>
+          <div class="activity-info">
+            <strong>全程包車 + 機場接送</strong>
+            <p>專車接送，不用搬行李擠電車</p>
+          </div>
+        </div>
+
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已包含</div>
+          <div class="activity-info">
+            <strong>福井恐龍博物館（兩日入場）+ 3面ダイノシアター</strong>
+            <p>世界三大恐龍博物館，50具完整骨架，48m 巨幕恐龍影廳</p>
+          </div>
+        </div>
+
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已包含</div>
+          <div class="activity-info">
+            <strong>野外恐龍博物館 + 化石挖掘</strong>
+            <p>在真實地層中親手挖掘億年化石</p>
+          </div>
+        </div>
+
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已包含</div>
+          <div class="activity-info">
+            <strong>恐龍森林大冒險（かつやまディノパーク）</strong>
+            <p>恐龍迷宮 + 森林探險，等比例恐龍模型散布林間</p>
+          </div>
+        </div>
+
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已包含</div>
+          <div class="activity-info">
+            <strong>恐龍列車（Day 3）</strong>
+            <p>暑假每日一班（09:35 發車），搭乘恐龍主題列車前往博物館</p>
+          </div>
+        </div>
+
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已包含</div>
+          <div class="activity-info">
+            <strong>化石實地開採（Day 2）</strong>
+            <p>在野外恐龍博物館親手挖掘億年化石，挖到的化石可帶回家</p>
+          </div>
+        </div>
+
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已包含</div>
+          <div class="activity-info">
+            <strong>SEC 恐龍博物館策展實習生課程</strong>
+            <p>調查化石、了解地層、製作專屬化石展示盒</p>
+          </div>
+        </div>
+
+        <div class="activity-card included">
+          <div class="activity-status">&#10003; 已含</div>
+          <div class="activity-info">
+            <strong>Day 4：名古屋市科學館</strong>
+            <p>擁有世界最大天文館球體的科學博物館 + SEC 策展實習生課程</p>
+          </div>
+        </div>
+
+        <!-- 可選行程（博物館內自選活動）-->
+        <div class="activity-card optional" data-key="fossilResearch" data-adult-jpy="1100" data-child-jpy="550">
+          <label class="activity-toggle">
+            <input type="checkbox" onchange="recalc()">
+            <span class="toggle-slider"></span>
+          </label>
+          <div class="activity-info">
+            <strong>化石研究體驗</strong>
+            <p>博物館內 3 種 Lab 體驗：化石クリーニング（用專業工具清理化石）/ T.rex 頭骨復元（組裝暴龍頭骨）/ CT 化石觀察。約 60 分鐘，需預約</p>
+            <span class="activity-price">+&yen;1,100/大人 &middot; +&yen;550/小孩</span>
+          </div>
+        </div>
+        <div class="activity-card optional" data-key="shibamasa" data-adult-jpy="4500" data-child-jpy="3300">
+          <label class="activity-toggle">
+            <input type="checkbox" onchange="recalc()">
+            <span class="toggle-slider"></span>
+          </label>
+          <div class="activity-info">
+            <strong>芝政世界 &mdash; 恐竜の森</strong>
+            <p>大型度假樂園，恐竜の森區域有等比例恐龍模型、恐龍迷宮、滑水道。適合半日遊</p>
+            <span class="activity-price">+&yen;4,500/大人 &middot; +&yen;3,300/小孩（夏期スーパーパスポート）</span>
+          </div>
+        </div>
+        <div class="activity-card optional" data-key="tojinbo" data-adult-jpy="0" data-child-jpy="0">
+          <label class="activity-toggle">
+            <input type="checkbox" onchange="recalc()">
+            <span class="toggle-slider"></span>
+          </label>
+          <div class="activity-info">
+            <strong>東尋坊 &mdash; SEC 地質調查</strong>
+            <p>日本國家天然紀念物，柱狀節理的壯觀岩壁。SEC 老師帶領觀察火成岩、地質變動（交通約 40 分鐘）</p>
+            <span class="activity-price">免費參觀（需安排交通時間）</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Step 4: 交通 -->
+      <div class="config-step">
+        <h3>③ 機票</h3>
+
+        <div class="config-row">
+          <label>機票</label>
+          <div class="pill-selector" id="flightSelector">
+            <button class="pill active" data-val="self" onclick="selectPill(this)">自行購買</button>
+            <button class="pill" data-val="agency" onclick="selectPill(this)">請 SEC 協助訂購</button>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;padding:16px;background:rgba(255,255,255,0.04);border-radius:12px;border:1px solid rgba(255,255,255,0.08);font-size:0.85rem;">
+          <p style="color:var(--amber);font-weight:600;margin-bottom:10px;">去程：桃園 &rarr; 小松（直飛）</p>
+          <table style="width:100%;border-collapse:collapse;color:rgba(245,239,230,0.8);font-size:0.8rem;">
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
+              <td style="padding:6px 0;">&#9733; 虎航 IT252</td>
+              <td>週四/日 11:50&rarr;15:35</td>
+              <td style="text-align:right;color:var(--amber);">NT$3,500~7,000</td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
+              <td style="padding:6px 0;">長榮 BR158</td>
+              <td>每日 06:35&rarr;10:25</td>
+              <td style="text-align:right;color:var(--amber);">NT$5,000~10,000</td>
+            </tr>
+          </table>
+
+          <p style="color:var(--amber);font-weight:600;margin:14px 0 10px;">回程</p>
+          <table style="width:100%;border-collapse:collapse;color:rgba(245,239,230,0.8);font-size:0.8rem;">
+            <tr><td colspan="3" style="padding:4px 0;color:rgba(245,239,230,0.5);font-size:0.75rem;">回程：小松/名古屋 &rarr; 桃園</td></tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
+              <td style="padding:6px 0;">虎航 IT253 小松</td>
+              <td>週四/日 16:45&rarr;19:20</td>
+              <td style="text-align:right;color:var(--amber);">NT$3,500~7,000</td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
+              <td style="padding:6px 0;">星宇 / 華航 名古屋</td>
+              <td>幾乎每日</td>
+              <td style="text-align:right;color:var(--amber);">NT$4,500~10,000</td>
+            </tr>
+          </table>
+
+          <p style="margin-top:12px;font-size:0.75rem;color:rgba(245,239,230,0.45);line-height:1.5;">
+            ＊以上為每人單程預估票價（2026 年 8 月旺季）。盂蘭盆節（8/13 梯次）票價可能再高 30-80%。建議提早 6 週以上訂購。
+          </p>
+        </div>
+      </div>
+
+      <!-- 即時報價卡（sticky） -->
+      <div class="price-summary-sticky" id="priceSummary">
+        <div class="price-summary-inner">
+          <div class="price-item">
+            <span class="price-label">你的行程</span>
+            <span class="price-detail" id="summaryPeople">2大1小（佔床）+1小（不佔床）</span>
+          </div>
+          <div class="price-item highlight">
+            <span class="price-label">預估團費總額</span>
+            <span class="price-value" id="summaryTotal">--</span>
+          </div>
+          <div class="price-breakdown" id="summaryBreakdown">
+            <span>佔床 &times;3: NT$49,000~58,000/人</span>
+            <span>不佔床 &times;1: NT$44,000~52,000/人</span>
+          </div>
+          <div class="price-note" id="priceNote">＊不含來回機票｜實際費用依出發季節調整</div>
+          <!-- Internal cost display (hidden by default) -->
+          <div class="price-summary-internal internal-only" id="summaryInternal">
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px;font-size:0.8rem;">
+              <div style="text-align:center;">
+                <div style="color:rgba(245,239,230,0.5);">毛利率</div>
+                <div style="color:#7ec89b;font-size:1.1rem;font-weight:700;" id="summaryMargin">--</div>
+              </div>
+              <div style="text-align:center;">
+                <div style="color:rgba(245,239,230,0.5);">總利潤</div>
+                <div style="color:#7ec89b;font-size:1.1rem;font-weight:700;" id="summaryProfit">--</div>
+              </div>
+              <div style="text-align:center;">
+                <div style="color:rgba(245,239,230,0.5);">人均成本</div>
+                <div style="color:#e8a87c;font-size:1.1rem;font-weight:700;" id="summaryAvgCost">--</div>
+              </div>
+            </div>
+          </div>
+          <button class="cta-button" onclick="scrollToReg()">
+            填寫報名資訊 &#8595;
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Internal Mode: Detail + Cost Breakdown (all hidden by default) -->
+    <div class="internal-only" id="internalCostBlock">
+      <div class="internal-cost-section">
+        <h3>SEC 內部成本明細（僅限內部模式）</h3>
+
+        <!-- Dashboard -->
+        <div id="internalDashboard" style="margin-bottom:24px;padding:20px;background:rgba(126,200,155,0.08);border:1px solid rgba(126,200,155,0.2);border-radius:12px;">
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;text-align:center;margin-bottom:16px;">
+            <div>
+              <div style="font-size:0.75rem;color:rgba(245,239,230,0.5);">總營收（中間值）</div>
+              <div style="font-size:1.3rem;font-weight:700;color:var(--amber);" id="dashRevenue">--</div>
+            </div>
+            <div>
+              <div style="font-size:0.75rem;color:rgba(245,239,230,0.5);">總成本</div>
+              <div style="font-size:1.3rem;font-weight:700;color:#e8a87c;" id="dashCost">--</div>
+            </div>
+            <div>
+              <div style="font-size:0.75rem;color:rgba(245,239,230,0.5);">總利潤</div>
+              <div style="font-size:1.3rem;font-weight:700;color:#7ec89b;" id="dashProfit">--</div>
+            </div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;font-size:0.8rem;color:rgba(245,239,230,0.8);">
+              <thead>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                  <th style="text-align:left;padding:6px;">類型</th>
+                  <th style="text-align:right;padding:6px;">人數</th>
+                  <th style="text-align:right;padding:6px;">成本/人</th>
+                  <th style="text-align:right;padding:6px;">售價/人（中）</th>
+                  <th style="text-align:right;padding:6px;">利潤/人</th>
+                  <th style="text-align:right;padding:6px;">毛利率</th>
+                </tr>
+              </thead>
+              <tbody id="dashPerPersonBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Pricing Simulator -->
+        <div id="pricingSimulator" style="margin-bottom:24px;padding:20px;background:rgba(212,165,116,0.08);border:1px solid rgba(212,165,116,0.2);border-radius:12px;">
+          <div style="font-size:0.9rem;color:var(--amber);font-weight:600;margin-bottom:12px;">定價模擬器</div>
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;flex-wrap:wrap;">
+            <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:0.8rem;color:rgba(245,239,230,0.8);">
+              <input type="radio" name="simMode" value="margin" checked onchange="runPricingSim()"> 固定毛利率 → 算售價
+            </label>
+            <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:0.8rem;color:rgba(245,239,230,0.8);">
+              <input type="radio" name="simMode" value="price" onchange="runPricingSim()"> 固定售價 → 算毛利率
+            </label>
+          </div>
+          <div id="simMarginMode" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+            <span style="font-size:0.8rem;color:rgba(245,239,230,0.6);">目標毛利率：</span>
+            <input type="range" id="simMarginSlider" min="5" max="40" value="18" step="1" oninput="runPricingSim()" style="flex:1;min-width:120px;">
+            <span id="simMarginValue" style="font-size:1rem;color:var(--amber);font-weight:700;min-width:45px;">18%</span>
+          </div>
+          <div id="simPriceMode" style="display:none;gap:12px;align-items:center;flex-wrap:wrap;">
+            <span style="font-size:0.8rem;color:rgba(245,239,230,0.6);">佔床售價（NTD）：</span>
+            <input type="number" id="simPriceInput" value="63000" step="1000" min="40000" max="100000" oninput="runPricingSim()" style="width:100px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:6px 10px;color:var(--text-light);font-size:0.9rem;">
+          </div>
+          <div id="simResult" style="margin-top:12px;overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;font-size:0.8rem;color:rgba(245,239,230,0.8);">
+              <thead>
+                <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                  <th style="text-align:left;padding:6px;">類型</th>
+                  <th style="text-align:right;padding:6px;">成本</th>
+                  <th style="text-align:right;padding:6px;">建議售價</th>
+                  <th style="text-align:right;padding:6px;">毛利率</th>
+                </tr>
+              </thead>
+              <tbody id="simResultBody"></tbody>
+            </table>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:8px;">
+            <button onclick="applySimPricing()" style="background:var(--amber);color:var(--dark);border:none;padding:8px 16px;border-radius:6px;font-size:0.8rem;cursor:pointer;font-weight:600;">套用此定價</button>
+            <span style="font-size:0.7rem;color:rgba(245,239,230,0.4);align-self:center;">套用後客戶端售價會即時更新</span>
+          </div>
+        </div>
+
+        <div class="calc-detail-toggle" style="margin-bottom:16px;">
+          <button class="calc-detail-btn" onclick="toggleDetail(this)">
+            查看費用明細 <span class="arrow">&#9660;</span>
+          </button>
+        </div>
+        <div class="calc-detail-body" id="calcDetailBody">
+          <div style="overflow-x: auto;">
+            <table class="breakdown-table" id="breakdownTable">
+              <thead><tr><th>項目</th><th style="text-align:right;">大人 (NTD)</th><th style="text-align:right;">小孩 (NTD)</th></tr></thead>
+              <tbody id="breakdownBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div style="overflow-x:auto; margin-bottom:16px;">
+          <table class="internal-cost-table">
+            <thead>
+              <tr><th>日期</th><th>項目</th><th style="text-align:right;">大人 (NTD)</th><th style="text-align:right;">小孩 (NTD)</th></tr>
+            </thead>
+            <tbody id="internalDailyBody"></tbody>
+          </table>
+        </div>
+
+        <div style="overflow-x:auto; margin-bottom:16px;">
+          <table class="internal-cost-table">
+            <thead>
+              <tr><th colspan="2">固定成本攤分</th></tr>
+            </thead>
+            <tbody id="internalFixedBody"></tbody>
+          </table>
+        </div>
+
+        <div style="overflow-x:auto; margin-bottom:16px;">
+          <table class="internal-cost-table">
+            <thead>
+              <tr><th colspan="2">毛利率分析</th></tr>
+            </thead>
+            <tbody id="internalMarginBody"></tbody>
+          </table>
+        </div>
+
+        <div class="internal-note">
+          <strong style="color:#7ec89b;">季節調整係數說明：</strong><br>
+          淡季（1-3月、11-12月）：住宿 &times;0.8（冬季，跨年/春節除外）<br>
+          平季（4-6月、9-10月）：住宿 &times;1.0（模板基準價格）<br>
+          旺季（7-8月）：住宿 &times;1.5（暑假，住宿可能漲 50%）<br>
+          超旺季（黃金週/盂蘭盆節/跨年）：住宿 &times;2.0（需個案確認）<br>
+          <em>門票和餐食通常不受季節影響，只有住宿會大幅波動。</em>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== COMPACT REGISTRATION FORM ===== -->
+  <div class="reg-inner" id="registration">
+    <div class="reg-compact" id="regSection">
+      <h3>填寫報名資訊</h3>
+      <p>確認行程後，請填寫以下資料完成報名</p>
+
+      <!-- 方案摘要（自動從配置器帶入） -->
+      <div class="your-config-summary" id="configSummary">
+        載入中...
+      </div>
+
+      <form id="regForm" onsubmit="submitRegistration(event)">
+
+        <!-- Contact Person -->
+        <div class="reg-form-group reveal">
+          <label>主要聯絡人<span class="required-mark">*</span></label>
+          <div class="reg-input-row">
+            <div class="reg-input-item">
+              <label>姓名</label>
+              <input type="text" class="reg-text-input" id="contact-name" name="contactName" required placeholder="請輸入姓名">
+            </div>
+            <div class="reg-input-item">
+              <label>電話</label>
+              <input type="tel" class="reg-text-input" name="contactPhone" required placeholder="例：0912-345-678">
+            </div>
+          </div>
+        </div>
+
+        <div class="reg-divider"></div>
+
+        <!-- Participant Blocks (dynamic based on configurator people count) -->
+        <div class="reg-form-group reveal" id="participantsContainer">
+          <label>參加者資料<span class="required-mark">*</span></label>
+          <div id="participantBlocks">
+            <!-- Dynamically generated from configurator people count -->
+          </div>
+        </div>
+
+        <div class="reg-divider"></div>
+
+        <!-- Special Needs -->
+        <div class="reg-form-group reveal">
+          <label>飲食限制 / 特殊需求</label>
+          <textarea class="reg-textarea" name="specialNeeds" placeholder="例如：
+素食需求、堅果過敏、起司過敏...等
+兒童安全座椅、嬰兒車...等
+如沒有，請填寫「無」"></textarea>
+        </div>
+
+        <div class="reg-divider"></div>
+
+        <!-- Consent -->
+        <div class="reg-form-group reveal">
+          <label>同意事項<span class="required-mark">*</span></label>
+          <div class="reg-checkbox-group">
+            <label>
+              <input type="checkbox" id="consentImage" required>
+              <span>肖像權使用同意</span>
+            </label>
+            <div class="reg-consent-text">本人同意主辦單位於活動中進行攝錄影，並將拍攝影像用於製作團員日程橫幅及日後活動宣傳（並僅用於團體照片，或經客人簽署同意後進行個別肖像使用）。</div>
+            <label>
+              <input type="checkbox" id="consentData" required>
+              <span>個人資料使用同意</span>
+            </label>
+            <div class="reg-consent-text">本人同意SEC蒐集本表的個人資料（姓名、生日、身分證、護照等），以用於辦理簽證及訂立酒旅行程等。SEC承諾此資料僅供本次活動使用。</div>
+          </div>
+        </div>
+
+        <div class="reg-divider"></div>
+
+        <!-- Submit -->
+        <div style="text-align:center;" class="reveal">
+          <button type="submit" class="reg-submit-btn" id="regSubmitBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            送出報名 (Email)
+          </button>
+          <p style="font-size:0.8rem; color:#888; margin-top:10px;">點擊後將開啟您的郵件程式，請確認寄出</p>
+        </div>
+      </form>
+
+      <!-- Thank You Message -->
+      <div class="reg-thank-you" id="regThankYou">
+        <h3>感謝您的報名！</h3>
+        <p>我們已收到您的報名資料，將儘快與您聯繫確認細節。</p>
+        <a class="btn btn-amber" href="https://lin.ee/oeLE5nP" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.82 2 10.5c0 2.83 1.74 5.36 4.42 7.02L5.5 21l3.84-2.11c.86.17 1.75.26 2.66.26 5.52 0 10-3.82 10-8.5S17.52 2 12 2z"/></svg>
+          LINE 客服聯繫 @sec.ventures
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SEC KNOWLEDGE HIGHLIGHTS ==================== -->
+<section class="about-sec-section" id="about-sec">
+  <div class="about-inner">
+    <h2 class="section-title reveal">
+      <span class="section-label">WHY SEC</span>
+      為什麼選 SEC
+    </h2>
+    <p class="brand-slogan reveal">「我們徹底體驗每一個景點，拒絕上車睡覺下車尿尿」</p>
+    <div class="about-grid">
+      <div class="about-card reveal">
+        <div class="about-icon">&#127891;</div>
+        <strong>知識設計專家</strong>
+        <p>團隊來自台大、中興大學昆蟲系與獸醫系，專注兒童科學教育超過 5 年，累計服務超過 20,000 位學員。每個景點都有 SEC 老師隨團引導，不是走馬看花。</p>
+      </div>
+      <div class="about-card reveal reveal-delay-1">
+        <div class="about-icon">&#129430;</div>
+        <strong>14 種教具隨行</strong>
+        <p>三疊紀到白堊紀的化石與模型實物帶著走：暴龍牙齒、三葉蟲、菊石、天然磁石... 在博物館現場比對，大人小孩一起長知識。</p>
+      </div>
+      <div class="about-card reveal">
+        <div class="about-icon">&#128221;</div>
+        <strong>學習手冊 + 任務卡</strong>
+        <p>每組家庭配發專屬手冊，透過任務卡引導親子一起觀察、假設、驗證。旅程結束還有策展實習生課程，動手製作化石展示盒帶回家。</p>
+      </div>
+      <div class="about-card reveal reveal-delay-1">
+        <div class="about-icon">&#128737;&#65039;</div>
+        <strong>安全承諾</strong>
+        <p>指定合作過的專屬司機，開車穩、情緒穩。幼童預先安排安全座椅。團費已含旅行業責任保險（中國信託產險承保），出發前協助提醒加保旅平險與不便險。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="highlights-section" id="highlights">
+  <div class="highlights-inner">
+    <div class="section-header light reveal">
+      <div class="label">Knowledge</div>
+      <h2>這趟旅程孩子會學到什麼</h2>
+    </div>
+    <div class="highlights-grid">
+      <div class="highlight-card reveal">
+        <div class="highlight-icon">&#128300;</div>
+        <div class="highlight-body">
+          <strong>化石辨識與挖掘</strong>
+          <p>在野外博物館親手挖掘化石，學習辨識不同類型的化石，體驗古生物學家的研究方法</p>
+        </div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-1">
+        <div class="highlight-icon">&#127758;</div>
+        <div class="highlight-body">
+          <strong>地質與板塊運動</strong>
+          <p>結合福井地質特色，探索為何日本能出土大量恐龍化石，從岩石看地球 2 億年的故事</p>
+        </div>
+      </div>
+      <div class="highlight-card reveal">
+        <div class="highlight-icon">&#9878;&#65039;</div>
+        <div class="highlight-body">
+          <strong>科學思維訓練</strong>
+          <p>觀察、假設、驗證 — 在博物館和化石現場實踐科學方法，親子一起培養批判性思考</p>
+        </div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-1">
+        <div class="highlight-icon">&#127942;</div>
+        <div class="highlight-body">
+          <strong>策展實習生課程</strong>
+          <p>SEC 特別課程：調查化石、了解地層、製作專屬化石展示盒帶回家</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== IMPORTANT NOTES ==================== -->
+<section class="notes-section" id="notes">
+  <div class="notes-inner">
+    <div class="section-header reveal">
+      <div class="label">Reminders</div>
+      <h2 style="color: var(--text-dark);">旅遊小提醒</h2>
+    </div>
+    <div class="notes-subtitle reveal">出發前請留意以下事項</div>
+    <ul class="notes-list reveal">
+      <li><strong>不包含：</strong>來回機票、個人消費、個人旅平險與不便險</li>
+      <li><strong>匯率：</strong>以出發前一個月匯率為準，目前試算以 1 JPY = 0.2 NTD 估算</li>
+      <li><strong>恐龍列車：</strong>非暑假期間僅週六日開車，行程可能依實際班次調整</li>
+      <li><strong>人數限制：</strong>成團人數需達最低標準，詳情請洽 SEC 團隊</li>
+      <li><strong>報名截止：</strong>出發前 45 天截止報名，以利統一預訂</li>
+      <li><strong>親子定義：</strong>小孩為 3-12 歲，未滿 3 歲請另洽；本團專為親子家庭設計</li>
+    </ul>
+    <div class="policy-block reveal">
+      <h3>取消與退費政策</h3>
+      <table class="policy-table">
+        <thead><tr><th>取消時間</th><th>退費方式</th></tr></thead>
+        <tbody>
+          <tr><td>出發前 45 天</td><td>全額退費（扣除行政手續費 NT$500）</td></tr>
+          <tr><td>出發前 30-44 天</td><td>退還 70% 團費</td></tr>
+          <tr><td>出發前 15-29 天</td><td>退還 50% 團費</td></tr>
+          <tr><td>出發前 7-14 天</td><td>退還 30% 團費</td></tr>
+          <tr><td>出發前 7 天內</td><td>恕不退費</td></tr>
+        </tbody>
+      </table>
+      <p class="policy-note">※ 如因不可抗力因素（天災、疫情等）取消，另依相關法規處理。以上退費比例參考交通部觀光署國外旅遊定型化契約。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TRAVEL INFO ==================== -->
+<section class="travel-info-section" id="travel-info">
+  <div class="travel-info-inner">
+    <h2 class="section-title reveal">
+      <span class="section-label">TRAVEL INFO</span>
+      旅遊資訊
+    </h2>
+    <div class="info-tabs">
+      <button class="info-tab active" data-tab="visa">簽證</button>
+      <button class="info-tab" data-tab="insurance">保險</button>
+      <button class="info-tab" data-tab="luggage">行李</button>
+      <button class="info-tab" data-tab="power">電壓時差</button>
+      <button class="info-tab" data-tab="clothing">穿著</button>
+      <button class="info-tab" data-tab="emergency">緊急聯絡</button>
+    </div>
+    <div class="info-content" id="infoContent">
+      <div class="info-panel active" data-panel="visa">
+        <h3>&#128706; 簽證</h3>
+        <ul>
+          <li>持中華民國護照免簽入境日本（停留 90 天內）</li>
+          <li>護照效期需超過入境日 6 個月以上</li>
+          <li>需備妥回程機票證明</li>
+          <li>入境時需填寫入境卡和海關申報單</li>
+          <li>日本入境需登錄 Visit Japan Web（建議出發前一週完成，請確認最新規定）</li>
+        </ul>
+      </div>
+      <div class="info-panel" data-panel="insurance">
+        <h3>&#128737;&#65039; 保險</h3>
+        <ul>
+          <li><strong>團費已含</strong>：旅行業責任保險（中國信託產險承保，意外身故及失能 250 萬、意外醫療 20 萬實支實付）</li>
+          <li>14 歲以下及 70 歲以上旅客，依法最高保額以 250 萬為限</li>
+          <li><strong>建議自行加保</strong>：❶ 旅遊平安險（個人意外保障）❷ 旅遊不便險（班機延誤、行李遺失）❸ 海外突發疾病醫療險（日本門診一次約 ¥5,000–10,000，強烈建議）</li>
+          <li>推薦：國泰、富邦線上投保（出發前一天仍可辦理），幾分鐘即可完成</li>
+        </ul>
+      </div>
+      <div class="info-panel" data-panel="luggage">
+        <h3>&#129523; 行李</h3>
+        <ul>
+          <li><strong>託運行李</strong>：依航空公司規定（虎航 20kg / 華航 23kg）</li>
+          <li><strong>手提行李</strong>：7 公斤以內，尺寸 56×36×23 cm</li>
+          <li><strong>禁止攜帶</strong>：液體超過 100ml、打火機、刀具</li>
+          <li><strong>建議攜帶</strong>：薄外套（博物館冷氣強）、防曬用品、舒適步行鞋、兒童水壺</li>
+          <li><strong>化石挖掘日</strong>：建議穿不怕髒的衣褲和包頭鞋</li>
+        </ul>
+      </div>
+      <div class="info-panel" data-panel="power">
+        <h3>&#128268; 電壓與時差</h3>
+        <ul>
+          <li><strong>電壓</strong>：日本為 100V / 50-60Hz，台灣電器可直接使用（插頭為雙平腳，與台灣相同）</li>
+          <li><strong>時差</strong>：日本比台灣快 1 小時（台灣 8:00 = 日本 9:00）</li>
+          <li><strong>網路</strong>：團費含一張日本上網 SIM 卡（吃到飽），於機場發放</li>
+        </ul>
+      </div>
+      <div class="info-panel" data-panel="clothing">
+        <h3>&#128085; 穿著建議</h3>
+        <ul>
+          <li><strong>8 月日間</strong>：短袖短褲 + 帽子 + 防曬乳 + 太陽眼鏡（氣溫 30-36&deg;C）</li>
+          <li><strong>室內場館</strong>：務必攜帶薄外套，博物館/科學館冷氣可低至 18-20&deg;C</li>
+          <li><strong>化石挖掘日</strong>：淺色不怕髒的長褲 + 包頭鞋 + 帽子 + 防蚊液</li>
+          <li><strong>防中暑必備</strong>：攜帶水壺（各場館可補水）、鹽分補充錠、手持小風扇</li>
+          <li><strong>溫泉飯店</strong>：飯店提供浴衣和拖鞋，不需自備</li>
+        </ul>
+      </div>
+      <div class="info-panel" data-panel="emergency">
+        <h3>&#128222; 緊急聯絡</h3>
+        <ul>
+          <li><strong>SEC 隨團講師</strong>：出發前一週提供手機號碼</li>
+          <li><strong>SEC 台灣客服</strong>：0962-046-068（邱博駿）</li>
+          <li><strong>SEC LINE</strong>：@sec.ventures</li>
+          <li><strong>日本緊急電話</strong>：110（警察）/ 119（消防/救護車）</li>
+          <li><strong>台灣駐日代表處</strong>：+81-3-3280-7811（東京）</li>
+          <li><strong>海外急難救助</strong>：+886-800-085-095（24小時免費）</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER CTA ==================== -->
+<footer class="footer-cta">
+  <div class="footer-cta-inner">
+    <h2 class="reveal">準備好出發了嗎？</h2>
+    <div class="footer-cta-buttons reveal">
+      <a class="btn btn-amber" id="confirmBtn" onclick="sendConfirmEmail(event)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        確認行程 (Email)
+      </a>
+      <a class="btn btn-outline-white" href="https://lin.ee/oeLE5nP" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.82 2 10.5c0 2.83 1.74 5.36 4.42 7.02L5.5 21l3.84-2.11c.86.17 1.75.26 2.66.26 5.52 0 10-3.82 10-8.5S17.52 2 12 2z"/></svg>
+        LINE 聯繫
+      </a>
+    </div>
+    <div class="footer-brand reveal">
+      <p class="footer-brand-name">SEC 姆育創意 | <a href="https://sec.ventures" target="_blank" rel="noopener">sec.ventures</a></p>
+      <p class="footer-agency">本行程由<strong>真程旅行社</strong>辦理 | 統編 54187072 | 交觀甲 7474 號 | 品保北 1988 號</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== JAVASCRIPT ==================== -->
+<!-- ==================== JAVASCRIPT ==================== -->
+<script>
+// ---- Plan switcher (kept as no-op for compatibility) ----
+
+(function() {
+  'use strict';
+
+  // ---- Pricing Tiers ----
+  // 8月旺季售價（已含旺季成本加價）
+  var regPricingTiers = window._SEC_TIERS = {
+    bed:     { priceLow: 58000, priceHigh: 68000 },
+    singleRoom: { priceLow: 78000, priceHigh: 88000 },
+    noBed:   { priceLow: 52000, priceHigh: 62000 },
+    infant:  { priceLow: 15000, priceHigh: 15000 }
+  };
+
+  // INTERNAL_MODE_START
+  // !! 發給客戶前，應 strip 掉 INTERNAL_MODE_START 到 INTERNAL_MODE_END 之間的所有程式碼 !!
+  var RATE = window._SEC_RATE = 0.2;
+  var CHARTER_TOTAL = window._SEC_CHARTER = 85888;
+  var INSTRUCTOR_DAILY = window._SEC_INST_DAILY = 3000;
+  var INSTRUCTOR_DAYS = window._SEC_INST_DAYS = 5;
+  var AGENCY_FEE_RATE = 0.02;
+
+  var BASE_ADULT_JPY = window._SEC_BASE_A = 110700;
+  var BASE_CHILD_JPY = window._SEC_BASE_C = 95350;
+
+  // 共用項目（Day 1-2）— 8月旺季價格（含盂蘭盆加價緩衝）
+  var SHARED_ITEMS = [
+    { name: 'Day1 住宿 Dormy Inn',     adultJPY: 22000, childJPY: 22000 },
+    { name: 'Day1 晚餐 北陸特色料理',    adultJPY: 2500,  childJPY: 2500 },
+    { name: 'Day2 恐龍博物館入場',       adultJPY: 1000,  childJPY: 500 },
+    { name: 'Day2 化石挖掘',             adultJPY: 1300,  childJPY: 650 },
+    { name: 'Day2 手套',                 adultJPY: 200,   childJPY: 200 },
+    { name: 'Day2 住宿',                 adultJPY: 22000, childJPY: 22000 },
+    { name: 'Day2 午餐 DINO CAFE',        adultJPY: 1500,  childJPY: 1500 },
+    { name: 'Day3 恐龍列車+博物館',      adultJPY: 4900,  childJPY: 3500 },
+    { name: 'Day3 午餐（特製恐龍午餐）',  adultJPY: 2000,  childJPY: 2000 }
+  ];
+
+  // 方案 A 專屬（Day 3-5：名古屋路線）— 8月旺季價格
+  var PLAN_A_ITEMS = [
+    { name: 'Day3 住宿 名古屋',          adultJPY: 25000, childJPY: 20000 },
+    { name: 'Day4 SEC策展實習生課程',     adultJPY: 500,   childJPY: 500 },
+    { name: 'Day4 名古屋科學館',          adultJPY: 800,   childJPY: 0 },
+    { name: 'Day4 住宿 名古屋',          adultJPY: 25000, childJPY: 18000 },
+    { name: 'Day4 午餐 日式便當',         adultJPY: 1500,  childJPY: 1500 },
+    { name: 'Day5 水和點心',             adultJPY: 500,   childJPY: 500 }
+  ];
+
+  // 根據方案取得完整明細
+  window.getBreakdownItems = function() {
+    return SHARED_ITEMS.concat(PLAN_A_ITEMS);
+  }
+
+  var BREAKDOWN_ITEMS = SHARED_ITEMS.concat(PLAN_A_ITEMS);
+  // INTERNAL_MODE_END
+
+  var OPTIONS = {
+    fossilResearch: { adultJPY: 1100, childJPY: 550 },
+    shibamasa:      { adultJPY: 4500, childJPY: 3300 }
+  };
+
+  // ---- State ----
+  var configState = window._SEC_CONFIG = {
+    rooms: [
+      { type: 'twin', adults: 2, children: [{ age: 7 }] },
+      { type: 'twin', adults: 1, children: [{ age: 3 }] }
+    ],
+    // derived totals (updated by syncRoomTotals)
+    adults: 3,
+    childBed: 1,
+    childNoBed: 1,
+    infant: 0,
+    days: 5,
+    departureDate: '2026-08-06',
+    plan: 'A',
+    flight: 'self'
+  };
+
+  // ---- Sync room totals ----
+  function syncRoomTotals() {
+    var rooms = configState.rooms;
+    configState.adults = rooms.reduce(function(s, r) { return s + r.adults; }, 0);
+    configState.childBed = rooms.reduce(function(s, r) {
+      return s + r.children.filter(function(c) { return c.age >= 7; }).length;
+    }, 0);
+    configState.childNoBed = rooms.reduce(function(s, r) {
+      return s + r.children.filter(function(c) { return c.age >= 2 && c.age < 7; }).length;
+    }, 0);
+    configState.infant = rooms.reduce(function(s, r) {
+      return s + r.children.filter(function(c) { return c.age < 2; }).length;
+    }, 0);
+  }
+
+  // ---- Render rooms UI ----
+  function renderRooms() {
+    var container = document.getElementById('roomsContainer');
+    if (!container) return;
+    var html = '';
+    configState.rooms.forEach(function(room, idx) {
+      html += '<div class="room-card" data-room="' + idx + '">';
+      html += '<div class="room-card-header">';
+      html += '<h4>房間 ' + (idx + 1) + '</h4>';
+      html += '<div style="display:flex;align-items:center;gap:12px;">';
+      html += '<select class="room-type-select" onchange="updateRoomType(' + idx + ',this.value)">';
+      html += '<option value="twin"' + (room.type === 'twin' ? ' selected' : '') + '>雙床房 Twin</option>';
+      html += '<option value="double"' + (room.type === 'double' ? ' selected' : '') + '>大床房 Double</option>';
+      html += '<option value="single"' + (room.type === 'single' ? ' selected' : '') + '>單人房 Single</option>';
+      html += '</select>';
+      if (configState.rooms.length > 1) {
+        html += '<button class="room-remove-btn" onclick="removeRoom(' + idx + ')">移除</button>';
+      }
+      html += '</div></div>';
+      // Adults
+      html += '<div class="room-guest-row">';
+      html += '<label>大人</label>';
+      html += '<div class="stepper">';
+      html += '<button class="stepper-btn" onclick="adjustRoom(' + idx + ',\'adults\',-1)">&#8722;</button>';
+      html += '<span>' + room.adults + '</span>';
+      html += '<button class="stepper-btn" onclick="adjustRoom(' + idx + ',\'adults\',1)">+</button>';
+      html += '</div></div>';
+      // Children
+      html += '<div class="room-guest-row">';
+      html += '<label>小孩</label>';
+      html += '<div class="stepper">';
+      html += '<button class="stepper-btn" onclick="adjustRoom(' + idx + ',\'children\',-1)">&#8722;</button>';
+      html += '<span>' + room.children.length + '</span>';
+      html += '<button class="stepper-btn" onclick="adjustRoom(' + idx + ',\'children\',1)">+</button>';
+      html += '</div></div>';
+      // Child age selects
+      if (room.children.length > 0) {
+        html += '<div class="child-ages-row">';
+        room.children.forEach(function(child, ci) {
+          html += '<select onchange="updateChildAge(' + idx + ',' + ci + ',this.value)">';
+          for (var a = 0; a <= 17; a++) {
+            html += '<option value="' + a + '"' + (child.age === a ? ' selected' : '') + '>' + (a === 0 ? '未滿1歲' : a + '歲') + '</option>';
+          }
+          html += '</select>';
+        });
+        html += '</div>';
+      }
+      html += '</div>';
+    });
+    container.innerHTML = html;
+  }
+
+  // ---- Room manipulation ----
+  window.addRoom = function() {
+    if (configState.rooms.length >= 8) return;
+    configState.rooms.push({ type: 'twin', adults: 2, children: [] });
+    syncRoomTotals();
+    renderRooms();
+    recalc();
+    updateParticipantBlocksFromConfig();
+  };
+
+  window.removeRoom = function(idx) {
+    if (configState.rooms.length <= 1) return;
+    configState.rooms.splice(idx, 1);
+    syncRoomTotals();
+    renderRooms();
+    recalc();
+    updateParticipantBlocksFromConfig();
+  };
+
+  window.updateRoomType = function(idx, val) {
+    var room = configState.rooms[idx];
+    room.type = val;
+    if (val === 'single') {
+      room.adults = 1;
+      room.children = [];
+    }
+    syncRoomTotals();
+    renderRooms();
+    recalc();
+    updateParticipantBlocksFromConfig();
+  };
+
+  window.adjustRoom = function(idx, field, delta) {
+    var room = configState.rooms[idx];
+    var maxOccupancy = room.type === 'single' ? 1 : 4;
+    var currentTotal = room.adults + room.children.length;
+    if (field === 'adults') {
+      var maxAdults = room.type === 'single' ? 1 : 4;
+      room.adults = Math.max(0, Math.min(maxAdults, room.adults + delta));
+    } else if (field === 'children') {
+      if (room.type === 'single') return; // 單人房不能加小孩
+      if (delta > 0 && room.children.length < 3) {
+        room.children.push({ age: 5 });
+      } else if (delta < 0 && room.children.length > 0) {
+        room.children.pop();
+      }
+    }
+    syncRoomTotals();
+    renderRooms();
+    recalc();
+    updateParticipantBlocksFromConfig();
+  };
+
+  window.updateChildAge = function(roomIdx, childIdx, age) {
+    configState.rooms[roomIdx].children[childIdx].age = parseInt(age);
+    syncRoomTotals();
+    recalc();
+    updateParticipantBlocksFromConfig();
+  };
+
+  // ---- Format number ----
+  window.fmt = function(n) {
+    return Math.round(n).toLocaleString('en-US');
+  };
+
+  // ---- Departure date options ----
+  var DEPARTURE_DATES = [
+    { val: '2026-08-06', label: '第一梯：8/6（四）→ 8/10（一）', sub: '請假 3 天｜避開盂蘭盆節' },
+    { val: '2026-08-20', label: '第二梯：8/20（四）→ 8/24（一）', sub: '請假 3 天｜暑假尾聲' },
+    { val: '2026-08-27', label: '第三梯：8/27（四）→ 8/31（一）', sub: '請假 3 天｜最接近開學' },
+    { val: '2026-08-13', label: '盂蘭盆節梯：8/13（四）→ 8/17（一）', sub: '請假 3 天｜日本連假，景點較擁擠、住宿費用較高' },
+    { val: 'custom', label: '其他日期（請備註）', sub: '' }
+  ];
+
+  function renderDepartureDates() {
+    var container = document.getElementById('departureDateSelector');
+    if (!container) return;
+
+    var html = '';
+    DEPARTURE_DATES.forEach(function(d) {
+      var isActive = d.val === configState.departureDate;
+      html += '<button class="pill' + (isActive ? ' active' : '') + '" data-val="' + d.val + '" onclick="selectPill(this)">';
+      if (d.sub) {
+        html += '<strong>' + d.label + '</strong><br><small style="opacity:0.7;">' + d.sub + '</small>';
+      } else {
+        html += d.label;
+      }
+      html += '</button>';
+    });
+    container.innerHTML = html;
+  }
+
+  // ---- Pill selector ----
+  window.selectPill = function(btn) {
+    var parent = btn.parentElement;
+    var pills = parent.querySelectorAll('.pill');
+    pills.forEach(function(p) { p.classList.remove('active'); });
+    btn.classList.add('active');
+
+    // Update state based on which selector
+    if (parent.id === 'departureDateSelector') {
+      configState.departureDate = btn.dataset.val;
+    } else if (parent.id === 'flightSelector') {
+      configState.flight = btn.dataset.val;
+    }
+    recalc();
+  };
+
+  // ---- Stepper adjust ----
+  window.adjust = function(type, delta) {
+    var min = 0;
+    var max = 20;
+    if (type === 'adults') min = 1;
+
+    configState[type] = Math.max(min, Math.min(max, configState[type] + delta));
+    var el = document.getElementById(type + 'Count');
+    if (el) el.textContent = configState[type];
+    recalc();
+    updateParticipantBlocksFromConfig();
+  };
+
+  // ---- Get option states from toggle cards ----
+  window.getOptionStates = function() {
+    var states = {};
+    var cards = document.querySelectorAll('.activity-card.optional');
+    cards.forEach(function(card) {
+      var key = card.dataset.key;
+      var checkbox = card.querySelector('input[type="checkbox"]');
+      states[key] = checkbox ? checkbox.checked : false;
+    });
+    return states;
+  };
+
+  // ---- Detail toggle ----
+  // ---- Pricing Simulator ----
+  window.runPricingSim = function() {
+    var mode = document.querySelector('input[name="simMode"]:checked')?.value || 'margin';
+    var marDiv = document.getElementById('simMarginMode');
+    var priDiv = document.getElementById('simPriceMode');
+    if (marDiv) marDiv.style.display = mode === 'margin' ? 'flex' : 'none';
+    if (priDiv) priDiv.style.display = mode === 'price' ? 'flex' : 'none';
+
+    // Get current cost data from recalc (use internal variables via closure)
+    var cs = window._SEC_CONFIG || {};
+    var R = window._SEC_RATE || 0.2;
+    var CT = window._SEC_CHARTER || 85888;
+    var ID = window._SEC_INST_DAILY || 3000;
+    var IDAYS = window._SEC_INST_DAYS || 5;
+    var BAJ = window._SEC_BASE_A || 110700;
+    var tiers = window._SEC_TIERS || {};
+
+    var adults = cs.adults || 2;
+    var childBed = cs.childBed || 0;
+    var childNoBed = cs.childNoBed || 0;
+    var infant = cs.infant || 0;
+    var bedPeople = adults + childBed;
+    var totalPeople = bedPeople + childNoBed + infant;
+    if (totalPeople === 0) return;
+
+    // Compute adult/child cost (simplified - same as recalc)
+    var items = (typeof getBreakdownItems === 'function') ? getBreakdownItems() : [];
+    var baseA = 0, baseC = 0;
+    for (var i = 0; i < items.length; i++) { baseA += items[i].adultJPY; baseC += items[i].childJPY; }
+    var charter = CT / totalPeople;
+    var actualDays = IDAYS;
+    var instPP = (ID * actualDays + baseA * R) / totalPeople;
+    var adultCost = baseA * R + charter + instPP;
+    var childCost = baseC * R + charter + instPP;
+
+    var body = document.getElementById('simResultBody');
+    if (!body) return;
+    var rows = '';
+
+    if (mode === 'margin') {
+      var targetMargin = parseInt(document.getElementById('simMarginSlider')?.value || 18) / 100;
+      document.getElementById('simMarginValue').textContent = Math.round(targetMargin * 100) + '%';
+      // sell = cost / (1 - margin - agencyFee)
+      var factor = 1 - targetMargin - 0.02;
+      var sellAdult = Math.ceil(adultCost / factor / 1000) * 1000;
+      var sellChild = Math.ceil(childCost / factor / 1000) * 1000;
+      var sellInfant = 15000;
+      var agencyPP = (sellAdult * bedPeople + sellChild * childNoBed + sellInfant * infant) * 0.02 / totalPeople;
+      var adultFinal = adultCost + agencyPP;
+      var childFinal = childCost + agencyPP;
+
+      rows += '<tr><td>大人/佔床</td><td style="text-align:right">' + fmt(adultFinal) + '</td><td style="text-align:right;color:var(--amber);font-weight:700">NT$' + fmt(sellAdult) + '</td><td style="text-align:right;color:#7ec89b">' + ((sellAdult - adultFinal) / sellAdult * 100).toFixed(1) + '%</td></tr>';
+      rows += '<tr><td>小孩/不佔床</td><td style="text-align:right">' + fmt(childFinal) + '</td><td style="text-align:right;color:var(--amber);font-weight:700">NT$' + fmt(sellChild) + '</td><td style="text-align:right;color:#7ec89b">' + ((sellChild - childFinal) / sellChild * 100).toFixed(1) + '%</td></tr>';
+      var totalRev = sellAdult * bedPeople + sellChild * childNoBed + sellInfant * infant;
+      var totalCostSim = adultFinal * bedPeople + childFinal * childNoBed + sellInfant * 0.5 * infant;
+      rows += '<tr style="border-top:2px solid rgba(255,255,255,0.15);font-weight:700"><td>全團利潤</td><td colspan="2" style="text-align:right;color:#7ec89b;font-size:1rem">NT$' + fmt(totalRev - totalCostSim) + '</td><td></td></tr>';
+      // Store for apply
+      window._simSellAdult = sellAdult;
+      window._simSellChild = sellChild;
+    } else {
+      var inputPrice = parseInt(document.getElementById('simPriceInput')?.value || 63000);
+      var sellAdult2 = inputPrice;
+      // NoBed sells at ~87% of adult price
+      var sellChild2 = Math.round(inputPrice * 0.87 / 1000) * 1000;
+      var totalRev2 = sellAdult2 * bedPeople + sellChild2 * childNoBed + 15000 * infant;
+      var agencyPP2 = totalRev2 * 0.02 / totalPeople;
+      var adultFinal2 = adultCost + agencyPP2;
+      var childFinal2 = childCost + agencyPP2;
+      var adultM = (sellAdult2 - adultFinal2) / sellAdult2 * 100;
+      var childM = (sellChild2 - childFinal2) / sellChild2 * 100;
+
+      rows += '<tr><td>大人/佔床</td><td style="text-align:right">' + fmt(adultFinal2) + '</td><td style="text-align:right;color:var(--amber)">NT$' + fmt(sellAdult2) + '</td><td style="text-align:right;color:' + (adultM >= 0 ? '#7ec89b' : '#e74c3c') + '">' + adultM.toFixed(1) + '%</td></tr>';
+      rows += '<tr><td>小孩/不佔床</td><td style="text-align:right">' + fmt(childFinal2) + '</td><td style="text-align:right;color:var(--amber)">NT$' + fmt(sellChild2) + '</td><td style="text-align:right;color:' + (childM >= 0 ? '#7ec89b' : '#e74c3c') + '">' + childM.toFixed(1) + '%</td></tr>';
+      var totalCostSim2 = adultFinal2 * bedPeople + childFinal2 * childNoBed + 15000 * 0.5 * infant;
+      rows += '<tr style="border-top:2px solid rgba(255,255,255,0.15);font-weight:700"><td>全團利潤</td><td colspan="2" style="text-align:right;color:' + ((totalRev2 - totalCostSim2) >= 0 ? '#7ec89b' : '#e74c3c') + ';font-size:1rem">NT$' + fmt(totalRev2 - totalCostSim2) + '</td><td></td></tr>';
+      window._simSellAdult = sellAdult2;
+      window._simSellChild = sellChild2;
+    }
+    body.innerHTML = rows;
+  };
+
+  window.applySimPricing = function() {
+    if (!window._simSellAdult) return;
+    var sellA = window._simSellAdult;
+    var sellC = window._simSellChild;
+    var spread = 5000; // +/- 5000 range
+    regPricingTiers.bed.priceLow = sellA - spread;
+    regPricingTiers.bed.priceHigh = sellA + spread;
+    regPricingTiers.noBed.priceLow = sellC - spread;
+    regPricingTiers.noBed.priceHigh = sellC + spread;
+    regPricingTiers.singleRoom.priceLow = sellA + 15000;
+    regPricingTiers.singleRoom.priceHigh = sellA + 25000;
+    // Sync window ref
+    window._SEC_TIERS = regPricingTiers;
+    recalc();
+  };
+
+  // Init simulator after page load
+  setTimeout(function() { if (typeof runPricingSim === 'function') runPricingSim(); }, 500);
+
+  window.toggleDetail = function(btn) {
+    btn.classList.toggle('open');
+    var body = document.getElementById('calcDetailBody');
+    body.classList.toggle('open');
+  };
+
+  // ---- Scroll to reg ----
+  window.scrollToReg = function() {
+    var el = document.getElementById('regSection');
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  // ---- Main recalc ----
+  window.recalc = function() {
+    var optionState = getOptionStates();
+
+    var adults = configState.adults;
+    var childBed = configState.childBed;
+    var childNoBed = configState.childNoBed;
+    var infant = configState.infant;
+    // Count single-room adults for pricing
+    var singleRoomAdults = configState.rooms.reduce(function(s, r) {
+      return s + (r.type === 'single' ? r.adults : 0);
+    }, 0);
+
+    var bedPeople = adults + childBed;
+    var totalPeople = bedPeople + childNoBed + infant;
+
+    // Tier selection
+    var pricingPeople = bedPeople + childNoBed;
+    var tierBed = regPricingTiers.bed;
+    var tierSingle = regPricingTiers.singleRoom;
+    var tierNoBed = regPricingTiers.noBed;
+    var tierInfant = regPricingTiers.infant;
+
+    // Calculate optional add-ons in JPY
+    var optAdultJPY = 0;
+    var optChildJPY = 0;
+
+    // Day 2 博物館門票已包含在基本費用中
+    // Day 3 恐龍列車為可選加購（含博物館第二次入場）
+
+    for (var key in optionState) {
+      if (optionState[key] && OPTIONS[key]) {
+        optAdultJPY += OPTIONS[key].adultJPY;
+        optChildJPY += OPTIONS[key].childJPY;
+      }
+    }
+
+    // Convert optional JPY add-ons to NTD and add to total
+    var optAdultNTD = Math.round(optAdultJPY * RATE);
+    var optChildNTD = Math.round(optChildJPY * RATE);
+
+    // Total low/high (base tier + optional add-ons)
+    var sharedAdults = adults - singleRoomAdults;
+    var totalLow = (tierBed.priceLow + optAdultNTD) * sharedAdults
+                 + (tierSingle.priceLow + optAdultNTD) * singleRoomAdults
+                 + (tierBed.priceLow + optChildNTD) * childBed
+                 + (tierNoBed.priceLow + optChildNTD) * childNoBed
+                 + tierInfant.priceLow * infant;
+    var totalHigh = (tierBed.priceHigh + optAdultNTD) * sharedAdults
+                  + (tierSingle.priceHigh + optAdultNTD) * singleRoomAdults
+                  + (tierBed.priceHigh + optChildNTD) * childBed
+                  + (tierNoBed.priceHigh + optChildNTD) * childNoBed
+                  + tierInfant.priceHigh * infant;
+
+    // Update summary people text
+    var peopleText = '';
+    if (adults > 0) peopleText += adults + '大人';
+    if (childBed > 0) peopleText += (peopleText ? '+' : '') + childBed + '小孩(佔床)';
+    if (childNoBed > 0) peopleText += (peopleText ? '+' : '') + childNoBed + '小孩(不佔床)';
+    if (infant > 0) peopleText += (peopleText ? '+' : '') + infant + '嬰幼兒';
+    if (configState.departureDate && configState.departureDate !== 'custom') {
+      var dmap = {'2026-08-06':'8/6-8/10','2026-08-13':'8/13-8/17(盂蘭盆)','2026-08-20':'8/20-8/24','2026-08-27':'8/27-8/31'};
+      peopleText += ' / ' + (dmap[configState.departureDate] || '5天4夜');
+    }
+    if (!configState.departureDate || configState.departureDate === 'custom') {
+      peopleText += ' / 5天4夜';
+    }
+
+    var summaryPeopleEl = document.getElementById('summaryPeople');
+    if (summaryPeopleEl) summaryPeopleEl.textContent = peopleText;
+
+    // Update total
+    var summaryTotalEl = document.getElementById('summaryTotal');
+    if (summaryTotalEl) {
+      if (totalLow === totalHigh) {
+        summaryTotalEl.textContent = 'NT$' + fmt(totalLow);
+      } else {
+        summaryTotalEl.textContent = 'NT$' + fmt(totalLow) + ' ~ ' + fmt(totalHigh);
+      }
+    }
+
+    // Update breakdown
+    var breakdownEl = document.getElementById('summaryBreakdown');
+    if (breakdownEl) {
+      var bdHtml = '';
+      if (bedPeople > 0) {
+        bdHtml += '<span>佔床 \u00d7' + bedPeople + ': NT$' + fmt(tierBed.priceLow) + '~' + fmt(tierBed.priceHigh) + '/人</span>';
+      }
+      if (childNoBed > 0) {
+        bdHtml += '<span>不佔床 \u00d7' + childNoBed + ': NT$' + fmt(tierNoBed.priceLow) + '~' + fmt(tierNoBed.priceHigh) + '/人</span>';
+      }
+      if (infant > 0) {
+        bdHtml += '<span>嬰幼兒 \u00d7' + infant + ': NT$' + fmt(tierInfant.priceLow) + '/人</span>';
+      }
+      // Show selected optional add-ons
+      var optNames = { fossilResearch: '化石研究體驗', shibamasa: '芝政世界' };
+      for (var optKey in optionState) {
+        if (optionState[optKey] && OPTIONS[optKey]) {
+          var optAdultNTD = Math.round(OPTIONS[optKey].adultJPY * 0.2);
+          var optChildNTD = Math.round(OPTIONS[optKey].childJPY * 0.2);
+          var optLabel = optNames[optKey] || optKey;
+          if (optAdultNTD === optChildNTD) {
+            bdHtml += '<span style="font-size:0.8rem;color:#888;">含' + optLabel + ' +NT$' + fmt(optAdultNTD) + '/人</span>';
+          } else {
+            bdHtml += '<span style="font-size:0.8rem;color:#888;">含' + optLabel + ' +NT$' + fmt(optAdultNTD) + '/大人 · NT$' + fmt(optChildNTD) + '/小孩</span>';
+          }
+        }
+      }
+      breakdownEl.innerHTML = bdHtml;
+    }
+
+    // Update flight note
+    var priceNoteEl = document.getElementById('priceNote');
+    if (priceNoteEl) {
+      if (configState.flight === 'agency') {
+        priceNoteEl.innerHTML = '＊總額尚未含機票費用，SEC 將另行報價協助訂購｜實際費用依出發季節調整';
+        priceNoteEl.style.color = '#d4a853';
+      } else {
+        priceNoteEl.innerHTML = '＊不含來回機票｜實際費用依出發季節調整';
+        priceNoteEl.style.color = '';
+      }
+    }
+
+    // Update config summary for registration
+    updateConfigSummary();
+
+    // INTERNAL_MODE_START
+    // Internal mode: cost calculation
+    if (typeof RATE !== 'undefined' && typeof SHARED_ITEMS !== 'undefined') {
+      // Calculate base JPY from current plan's breakdown items
+      var currentItems = getBreakdownItems();
+      var baseAdultJPY = 0, baseChildJPY = 0;
+      for (var bi = 0; bi < currentItems.length; bi++) {
+        baseAdultJPY += currentItems[bi].adultJPY;
+        baseChildJPY += currentItems[bi].childJPY;
+      }
+
+      // Add selected optional add-ons to cost (options are NOT in base items)
+      var optAdultAdd = 0;
+      var optChildAdd = 0;
+      for (var oKey in OPTIONS) {
+        if (optionState[oKey]) {
+          optAdultAdd += OPTIONS[oKey].adultJPY;
+          optChildAdd += OPTIONS[oKey].childJPY;
+        }
+      }
+
+      var adultJPY = baseAdultJPY + optAdultAdd;
+      var childJPY = baseChildJPY + optChildAdd;
+      var charterPerPerson = totalPeople > 0 ? CHARTER_TOTAL / totalPeople : 0;
+
+      var adultCostNTD = adultJPY * RATE + charterPerPerson;
+      var childCostNTD = childJPY * RATE + charterPerPerson;
+
+      var instructorTravelNTD = adultJPY * RATE;
+      var actualInstructorDays = INSTRUCTOR_DAYS;
+      var instructorCost = INSTRUCTOR_DAILY * actualInstructorDays + instructorTravelNTD;
+      var instructorPerPerson = totalPeople > 0 ? instructorCost / totalPeople : 0;
+
+      adultCostNTD += instructorPerPerson;
+      childCostNTD += instructorPerPerson;
+
+      var sellAdultMid = Math.round((tierBed.priceLow + tierBed.priceHigh) / 2);
+      var sellChildMid = Math.round((tierNoBed.priceLow + tierNoBed.priceHigh) / 2);
+      var totalRevenueMid = sellAdultMid * bedPeople + sellChildMid * childNoBed + tierInfant.priceLow * infant;
+      var agencyFee = totalRevenueMid * AGENCY_FEE_RATE;
+      var agencyFeePerPerson = totalPeople > 0 ? agencyFee / totalPeople : 0;
+
+      adultCostNTD += agencyFeePerPerson;
+      childCostNTD += agencyFeePerPerson;
+
+      var totalCost = adultCostNTD * bedPeople + childCostNTD * childNoBed + (tierInfant.priceLow * 0.5) * infant;
+      var margin = totalRevenueMid > 0 ? ((totalRevenueMid - totalCost) / totalRevenueMid * 100) : 0;
+
+      var totalProfit = totalRevenueMid - totalCost;
+      var avgCost = totalPeople > 0 ? totalCost / totalPeople : 0;
+
+      var marginEl = document.getElementById('summaryMargin');
+      if (marginEl) marginEl.textContent = margin.toFixed(1) + '%';
+      var profitEl = document.getElementById('summaryProfit');
+      if (profitEl) profitEl.textContent = 'NT$' + fmt(totalProfit);
+      var avgCostEl = document.getElementById('summaryAvgCost');
+      if (avgCostEl) avgCostEl.textContent = 'NT$' + fmt(avgCost);
+
+      // Dashboard
+      var dashRev = document.getElementById('dashRevenue');
+      var dashCostEl = document.getElementById('dashCost');
+      var dashProfitEl = document.getElementById('dashProfit');
+      if (dashRev) dashRev.textContent = 'NT$' + fmt(totalRevenueMid);
+      if (dashCostEl) dashCostEl.textContent = 'NT$' + fmt(totalCost);
+      if (dashProfitEl) {
+        dashProfitEl.textContent = 'NT$' + fmt(totalProfit);
+        dashProfitEl.style.color = totalProfit >= 0 ? '#7ec89b' : '#e74c3c';
+      }
+
+      // Per-person breakdown table
+      var ppBody = document.getElementById('dashPerPersonBody');
+      if (ppBody) {
+        var sellSingleMid = Math.round((tierSingle.priceLow + tierSingle.priceHigh) / 2);
+        var infantCost = tierInfant.priceLow * 0.5;
+        var ppRows = '';
+        var adultProfit = sellAdultMid - adultCostNTD;
+        var adultMarginPct = sellAdultMid > 0 ? (adultProfit / sellAdultMid * 100) : 0;
+        if (adults - singleRoomAdults > 0) {
+          ppRows += '<tr><td>大人（共住）</td><td style="text-align:right">' + (adults - singleRoomAdults) + '</td><td style="text-align:right">' + fmt(adultCostNTD) + '</td><td style="text-align:right;color:var(--amber)">' + fmt(sellAdultMid) + '</td><td style="text-align:right;color:' + (adultProfit >= 0 ? '#7ec89b' : '#e74c3c') + '">' + fmt(adultProfit) + '</td><td style="text-align:right">' + adultMarginPct.toFixed(1) + '%</td></tr>';
+        }
+        if (singleRoomAdults > 0) {
+          var singleProfit = sellSingleMid - adultCostNTD;
+          var singleMarginPct = sellSingleMid > 0 ? (singleProfit / sellSingleMid * 100) : 0;
+          ppRows += '<tr><td>大人（單人房）</td><td style="text-align:right">' + singleRoomAdults + '</td><td style="text-align:right">' + fmt(adultCostNTD) + '</td><td style="text-align:right;color:var(--amber)">' + fmt(sellSingleMid) + '</td><td style="text-align:right;color:#7ec89b">' + fmt(singleProfit) + '</td><td style="text-align:right">' + singleMarginPct.toFixed(1) + '%</td></tr>';
+        }
+        if (childBed > 0) {
+          ppRows += '<tr><td>小孩（佔床 7+）</td><td style="text-align:right">' + childBed + '</td><td style="text-align:right">' + fmt(adultCostNTD) + '</td><td style="text-align:right;color:var(--amber)">' + fmt(sellAdultMid) + '</td><td style="text-align:right;color:' + (adultProfit >= 0 ? '#7ec89b' : '#e74c3c') + '">' + fmt(adultProfit) + '</td><td style="text-align:right">' + adultMarginPct.toFixed(1) + '%</td></tr>';
+        }
+        if (childNoBed > 0) {
+          var noBedProfit = sellChildMid - childCostNTD;
+          var noBedMarginPct = sellChildMid > 0 ? (noBedProfit / sellChildMid * 100) : 0;
+          ppRows += '<tr><td>小孩（不佔床 2-6）</td><td style="text-align:right">' + childNoBed + '</td><td style="text-align:right">' + fmt(childCostNTD) + '</td><td style="text-align:right;color:var(--amber)">' + fmt(sellChildMid) + '</td><td style="text-align:right;color:' + (noBedProfit >= 0 ? '#7ec89b' : '#e74c3c') + '">' + fmt(noBedProfit) + '</td><td style="text-align:right">' + noBedMarginPct.toFixed(1) + '%</td></tr>';
+        }
+        if (infant > 0) {
+          ppRows += '<tr><td>嬰兒（&lt;2）</td><td style="text-align:right">' + infant + '</td><td style="text-align:right">' + fmt(infantCost) + '</td><td style="text-align:right;color:var(--amber)">' + fmt(tierInfant.priceLow) + '</td><td style="text-align:right;color:#7ec89b">' + fmt(tierInfant.priceLow - infantCost) + '</td><td style="text-align:right">50.0%</td></tr>';
+        }
+        ppRows += '<tr style="border-top:2px solid rgba(255,255,255,0.15);font-weight:700;"><td>合計</td><td style="text-align:right">' + totalPeople + '</td><td style="text-align:right;color:#e8a87c">' + fmt(totalCost) + '</td><td style="text-align:right;color:var(--amber)">' + fmt(totalRevenueMid) + '</td><td style="text-align:right;color:' + (totalProfit >= 0 ? '#7ec89b' : '#e74c3c') + '">' + fmt(totalProfit) + '</td><td style="text-align:right">' + margin.toFixed(1) + '%</td></tr>';
+        ppBody.innerHTML = ppRows;
+      }
+
+      var tbody = document.getElementById('breakdownBody');
+      if (tbody) {
+        var rows = '';
+        for (var i = 0; i < currentItems.length; i++) {
+          var item = currentItems[i];
+          if (item.option && !optionState[item.option]) continue;
+          var aNTD = item.adultJPY * RATE;
+          var cNTD = item.childJPY * RATE;
+          rows += '<tr><td>' + item.name + '</td><td class="num">' + fmt(aNTD) + '</td><td class="num">' + fmt(cNTD) + '</td></tr>';
+        }
+        // Show selected optional add-ons as separate rows
+        var optNames2 = { fossilResearch: '化石研究體驗（選配）', shibamasa: '芝政世界（選配）', tojinbo: '東尋坊（選配，免費）' };
+        for (var oKey2 in OPTIONS) {
+          if (optionState[oKey2]) {
+            var oA = OPTIONS[oKey2].adultJPY * RATE;
+            var oC = OPTIONS[oKey2].childJPY * RATE;
+            rows += '<tr style="color:#e8a87c;"><td>' + (optNames2[oKey2] || oKey2) + '</td><td class="num">+' + fmt(oA) + '</td><td class="num">+' + fmt(oC) + '</td></tr>';
+          }
+        }
+        rows += '<tr><td>包車分攤（NT$' + fmt(CHARTER_TOTAL) + ' / ' + totalPeople + '人）</td><td class="num">' + fmt(charterPerPerson) + '</td><td class="num">' + fmt(charterPerPerson) + '</td></tr>';
+        rows += '<tr><td>隨團導師分攤（' + actualInstructorDays + '日 \u00d7 NT$' + fmt(INSTRUCTOR_DAILY) + ' + 旅費）</td><td class="num">' + fmt(instructorPerPerson) + '</td><td class="num">' + fmt(instructorPerPerson) + '</td></tr>';
+        rows += '<tr><td>代辦手續費（2%）</td><td class="num">' + fmt(agencyFeePerPerson) + '</td><td class="num">' + fmt(agencyFeePerPerson) + '</td></tr>';
+        rows += '<tr class="total-row"><td>每人成本小計</td><td class="num">' + fmt(adultCostNTD) + '</td><td class="num">' + fmt(childCostNTD) + '</td></tr>';
+        rows += '<tr class="total-row"><td>建議售價</td><td class="num" style="color:var(--amber);font-size:1.05rem;">' + fmt(sellAdultMid) + '</td><td class="num" style="color:var(--amber);font-size:1.05rem;">--</td></tr>';
+        var adultMargin = sellAdultMid - adultCostNTD;
+        rows += '<tr class="margin-row"><td>每人毛利</td><td class="num">' + fmt(adultMargin) + '</td><td class="num">--</td></tr>';
+        tbody.innerHTML = rows;
+      }
+      // Rebuild the daily/fixed/margin tables
+      if (typeof buildInternalCostTables === 'function') {
+        buildInternalCostTables();
+      }
+    }
+    // INTERNAL_MODE_END
+  };
+
+  // ---- Update config summary for registration section ----
+  window.updateConfigSummary = function() {
+    var el = document.getElementById('configSummary');
+    if (!el) return;
+
+    var dmap = {'2026-08-06':'8/6（四）→ 8/10（一）','2026-08-13':'8/13（四）→ 8/17（一）盂蘭盆節','2026-08-20':'8/20（四）→ 8/24（一）','2026-08-27':'8/27（四）→ 8/31（一）','custom':'其他日期'};
+    var dateText = dmap[configState.departureDate] || '未選擇';
+    var daysText = '5天4夜';
+
+    var pplParts = [];
+    if (configState.adults > 0) pplParts.push(configState.adults + '大人');
+    if (configState.childBed > 0) pplParts.push(configState.childBed + '小孩(佔床)');
+    if (configState.childNoBed > 0) pplParts.push(configState.childNoBed + '小孩(不佔床)');
+    if (configState.infant > 0) pplParts.push(configState.infant + '嬰幼兒');
+
+    var roomTypes = { twin: '雙床房', double: '大床房', single: '單人房' };
+    var roomText = configState.rooms.map(function(r, i) {
+      return '房' + (i + 1) + ':' + (roomTypes[r.type] || '雙床房');
+    }).join('、');
+
+    var optionState = getOptionStates();
+    var includedItems = ['恐龍博物館', '化石挖掘', '名古屋市科學館'];
+    if (optionState.fossilResearch) includedItems.push('化石研究體驗');
+
+    var totalEl = document.getElementById('summaryTotal');
+    var totalText = totalEl ? totalEl.textContent : '--';
+
+    var summary = '出發日期：' + dateText + ' / ' + daysText + '\n';
+    summary += '行程：恐龍 + 名古屋科學館（5天4夜）\n';
+    summary += '人數：' + pplParts.join(' + ') + '\n';
+    summary += '房型：' + roomText + '\n';
+    summary += '含：' + includedItems.join('、') + '\n';
+    summary += '預估費用：' + totalText;
+
+    el.textContent = summary;
+  }
+
+  // ---- Update participant blocks from config ----
+  window.updateParticipantBlocksFromConfig = function() {
+    var container = document.getElementById('participantBlocks');
+    if (!container) return;
+    var roomTypes = { twin: '雙床房', double: '大床房', single: '單人房' };
+    var html = '';
+    var idx = 0;
+    configState.rooms.forEach(function(room, ri) {
+      html += '<div style="margin-bottom:16px;padding:12px;background:rgba(201,169,110,0.06);border-radius:8px;border-left:3px solid var(--amber);">';
+      html += '<h4 style="color:var(--amber);font-family:\'Noto Serif TC\',serif;font-size:0.9rem;margin:0 0 12px;">房間 ' + (ri + 1) + '（' + (roomTypes[room.type] || '雙床房') + '）</h4>';
+      for (var a = 0; a < room.adults; a++) {
+        idx++;
+        html += '<div class="reg-participant-block" id="participant-' + idx + '">';
+        html += '<h4>第 ' + idx + ' 位 — 大人</h4>';
+        html += '<div class="reg-input-row three-col">';
+        html += '<div class="reg-input-item"><label>姓名 *</label><input type="text" class="reg-text-input" name="p' + idx + 'Name" placeholder="中文全名" required></div>';
+        html += '<div class="reg-input-item"><label>出生年月日 *</label><input type="date" class="reg-text-input" name="p' + idx + 'Birthday" required></div>';
+        html += '<div class="reg-input-item"><label>身分證字號 *</label><input type="text" class="reg-text-input" name="p' + idx + 'ID" placeholder="A123456789" required><small style="color:#888;font-size:0.75rem;">需提供身分證或護照號碼</small></div>';
+        html += '</div></div>';
+      }
+      room.children.forEach(function(child) {
+        idx++;
+        var childLabel = child.age < 2 ? '嬰幼兒(' + child.age + '歲)' : child.age < 7 ? '小孩 ' + child.age + '歲(不佔床)' : '小孩 ' + child.age + '歲(佔床)';
+        html += '<div class="reg-participant-block" id="participant-' + idx + '">';
+        html += '<h4>第 ' + idx + ' 位 — ' + childLabel + '</h4>';
+        html += '<div class="reg-input-row three-col">';
+        html += '<div class="reg-input-item"><label>姓名 *</label><input type="text" class="reg-text-input" name="p' + idx + 'Name" placeholder="中文全名" required></div>';
+        html += '<div class="reg-input-item"><label>出生年月日 *</label><input type="date" class="reg-text-input" name="p' + idx + 'Birthday" required></div>';
+        if (child.age >= 2) {
+          html += '<div class="reg-input-item"><label>身分證字號 *</label><input type="text" class="reg-text-input" name="p' + idx + 'ID" placeholder="A123456789" required></div>';
+        }
+        html += '</div></div>';
+      });
+      html += '</div>';
+    });
+    container.innerHTML = html;
+  }
+
+  // ---- Option toggle (legacy support for option-card section) ----
+  window.toggleOption = function(checkboxEl) {
+    var card = checkboxEl.closest('.option-card');
+    if (!card) return;
+    var key = card.dataset.option;
+    card.classList.toggle('checked', checkboxEl.checked);
+    var status = card.querySelector('.option-card-status');
+    if (status) status.textContent = checkboxEl.checked ? '已選擇' : '點擊加入';
+
+    // Sync with configurator optional cards
+    var configCard = document.querySelector('.activity-card.optional[data-key="' + key + '"]');
+    if (configCard) {
+      var configCheckbox = configCard.querySelector('input[type="checkbox"]');
+      if (configCheckbox) configCheckbox.checked = checkboxEl.checked;
+    }
+    recalc();
+  };
+
+  window.toggleOptionCard = function(cardEl) {
+    var checkbox = cardEl.querySelector('input[type="checkbox"]');
+    checkbox.checked = !checkbox.checked;
+    cardEl.classList.toggle('checked', checkbox.checked);
+    var status = cardEl.querySelector('.option-card-status');
+    if (status) status.textContent = checkbox.checked ? '已選擇' : '點擊加入';
+
+    var key = cardEl.dataset.option;
+    var configCard = document.querySelector('.activity-card.optional[data-key="' + key + '"]');
+    if (configCard) {
+      var configCheckbox = configCard.querySelector('input[type="checkbox"]');
+      if (configCheckbox) configCheckbox.checked = checkbox.checked;
+    }
+    recalc();
+  };
+
+  // ---- Legacy support: adjustNum / clampAndCalc (for option-card section number inputs) ----
+  window.adjustNum = function(id, delta) {
+    var input = document.getElementById(id);
+    if (!input) return;
+    var min = parseInt(input.min);
+    var max = parseInt(input.max);
+    var val = parseInt(input.value) + delta;
+    if (val < min) val = min;
+    if (val > max) val = max;
+    input.value = val;
+    recalc();
+  };
+
+  window.clampAndCalc = function(input, min, max) {
+    var val = parseInt(input.value);
+    if (isNaN(val) || val < min) val = min;
+    if (val > max) val = max;
+    input.value = val;
+    recalc();
+  };
+
+  // ---- Email (footer confirm) ----
+  window.sendConfirmEmail = function(e) {
+    e.preventDefault();
+    var totalEl = document.getElementById('summaryTotal');
+    var totalText = totalEl ? totalEl.textContent : '--';
+    var peopleEl = document.getElementById('summaryPeople');
+    var peopleText = peopleEl ? peopleEl.textContent : '--';
+
+    var optionState = getOptionStates();
+    var opts = [];
+    if (optionState.fossilResearch) opts.push('化石研究體驗');
+
+    var dmap = {'2026-08-06':'8/6（四）→ 8/10（一）','2026-08-13':'8/13（四）→ 8/17（一）盂蘭盆節','2026-08-20':'8/20（四）→ 8/24（一）','2026-08-27':'8/27（四）→ 8/31（一）','custom':'其他日期'};
+    var dateText = dmap[configState.departureDate] || '未選擇';
+
+    var body = '您好，\n\n'
+      + '我想確認以下福井恐龍之旅行程：\n\n'
+      + '出發梯次：' + dateText + '\n'
+      + '行程：恐龍 + 名古屋科學館（5天4夜）\n'
+      + '人數：' + peopleText + '\n'
+      + '預估費用：' + totalText + '\n'
+      + '自選體驗：' + (opts.length > 0 ? opts.join('、') : '無') + '\n'
+      + '※ 不包含來回機票\n\n'
+      + '請與我聯繫確認細節，謝謝！\n';
+
+    var subject = encodeURIComponent('福井恐龍之旅 行程確認');
+    var bodyEnc = encodeURIComponent(body);
+    window.location.href = 'mailto:jameschiou@sec.ventures?subject=' + subject + '&body=' + bodyEnc;
+  };
+
+  // ---- Photo Gallery ----
+  function initGalleries() {
+    // For day-image-wrapper, merge into nearest gallery
+    document.querySelectorAll('.day-image-wrapper').forEach(function(wrapper) {
+      var img = wrapper.querySelector('img');
+      if (!img) return;
+      // Find the extra-photos in the same parent split
+      var splitParent = wrapper.closest('.day-split') || wrapper.closest('.day-inner');
+      if (!splitParent) return;
+      var grid = splitParent.querySelector('.extra-photo-grid');
+      if (grid) {
+        var thumb = document.createElement('img');
+        thumb.src = img.src;
+        thumb.alt = img.alt;
+        thumb.loading = 'lazy';
+        grid.insertBefore(thumb, grid.firstChild);
+      }
+      wrapper.style.display = 'none';
+    });
+
+    // For each venue-card, merge venue-card-photo into gallery
+    document.querySelectorAll('.venue-card').forEach(function(card) {
+      var heroImg = card.querySelector('.venue-card-photo');
+      var grid = card.querySelector('.extra-photo-grid');
+      if (!heroImg) return;
+
+      // If no grid exists, create one
+      if (!grid) {
+        var photosDiv = card.querySelector('.extra-photos');
+        if (!photosDiv) {
+          photosDiv = document.createElement('div');
+          photosDiv.className = 'extra-photos';
+          var body = card.querySelector('.venue-card-body');
+          if (body) body.appendChild(photosDiv);
+        }
+        grid = document.createElement('div');
+        grid.className = 'extra-photo-grid';
+        photosDiv.appendChild(grid);
+      }
+
+      // Prepend hero image as first thumbnail
+      var heroThumb = document.createElement('img');
+      heroThumb.src = heroImg.src;
+      heroThumb.alt = heroImg.alt;
+      heroThumb.loading = 'lazy';
+      grid.insertBefore(heroThumb, grid.firstChild);
+
+      // Hide original hero image
+      heroImg.style.display = 'none';
+
+      // Move gallery to top of card (where hero was)
+      var galleryContainer = grid.parentElement;
+      var body = card.querySelector('.venue-card-body');
+      if (body) body.insertBefore(galleryContainer, body.firstChild);
+    });
+
+    // Now init all galleries with main image + thumbnails
+    document.querySelectorAll('.extra-photo-grid').forEach(function(grid) {
+      var imgs = grid.querySelectorAll('img');
+      if (imgs.length === 0) return;
+      var parent = grid.parentElement;
+      if (parent.querySelector('.photo-gallery-main')) return;
+
+      var main = document.createElement('img');
+      main.className = 'photo-gallery-main';
+      main.src = imgs[0].src;
+      main.alt = imgs[0].alt;
+      main.loading = 'lazy';
+      parent.insertBefore(main, grid);
+      imgs[0].classList.add('gallery-active');
+
+      imgs.forEach(function(thumb) {
+        thumb.addEventListener('click', function() {
+          main.src = thumb.src;
+          main.alt = thumb.alt;
+          grid.querySelectorAll('img').forEach(function(t) { t.classList.remove('gallery-active'); });
+          thumb.classList.add('gallery-active');
+        });
+      });
+    });
+  }
+
+  // ---- Init ----
+  syncRoomTotals();
+  renderRooms();
+  renderDepartureDates();
+  recalc();
+  updateParticipantBlocksFromConfig();
+  initGalleries();
+
+  // Departure date selector is now pill-based, no date input needed
+
+  // ---- Scroll reveal with IntersectionObserver ----
+  var revealElements = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    revealElements.forEach(function(el) {
+      observer.observe(el);
+    });
+  } else {
+    revealElements.forEach(function(el) {
+      el.classList.add('visible');
+    });
+  }
+})();
+
+
+// ==================== PWA: Service Worker & Install ==================== //
+(function() {
+  'use strict';
+
+  if ('serviceWorker' in navigator) {
+    var swCode = [
+      "var CACHE_NAME = 'sec-travel-v2';",
+      "self.addEventListener('install', function(e) {",
+      "  e.waitUntil(caches.open(CACHE_NAME).then(function(cache) {",
+      "    return cache.addAll([self.location.href]);",
+      "  }));",
+      "  self.skipWaiting();",
+      "});",
+      "self.addEventListener('activate', function(e) {",
+      "  e.waitUntil(self.clients.claim());",
+      "});",
+      "self.addEventListener('fetch', function(e) {",
+      "  e.respondWith(",
+      "    caches.match(e.request).then(function(r) {",
+      "      return r || fetch(e.request).then(function(response) {",
+      "        return caches.open(CACHE_NAME).then(function(cache) {",
+      "          cache.put(e.request, response.clone());",
+      "          return response;",
+      "        });",
+      "      });",
+      "    }).catch(function() {",
+      "      return caches.match(self.location.href);",
+      "    })",
+      "  );",
+      "});"
+    ].join('\n');
+
+    var blob = new Blob([swCode], { type: 'application/javascript' });
+    var swUrl = URL.createObjectURL(blob);
+    navigator.serviceWorker.register(swUrl).catch(function() {});
+  }
+
+  var deferredPrompt = null;
+  var banner = document.getElementById('install-banner');
+
+  window.addEventListener('beforeinstallprompt', function(e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (banner) {
+      banner.style.display = 'flex';
+      // Auto-dismiss after 8 seconds
+      setTimeout(function() { if (banner) banner.style.display = 'none'; }, 8000);
+    }
+  });
+
+  window.installApp = function() {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function(choiceResult) {
+        if (choiceResult.outcome === 'accepted') {
+          if (banner) banner.style.display = 'none';
+        }
+        deferredPrompt = null;
+      });
+    }
+  };
+
+  if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true) {
+    if (banner) banner.style.display = 'none';
+  }
+})();
+
+// ==================== URL Parameters & Internal Mode ==================== //
+(function() {
+  'use strict';
+
+  var params = new URLSearchParams(window.location.search);
+  var clientName = params.get('name');
+  var mode = params.get('mode');
+  var key = params.get('key');
+  var session = params.get('session');
+
+  // Personalization
+  if (clientName) {
+    var heroSub = document.querySelector('.hero-subtitle');
+    if (heroSub) heroSub.textContent = clientName + ' 專屬行程提案';
+    var contactField = document.getElementById('contact-name');
+    if (contactField) contactField.value = clientName;
+    // Update configurator title
+    var configTitle = document.querySelector('.configurator > h2');
+    if (configTitle) configTitle.textContent = clientName + '的恐龍之旅';
+  }
+
+  // Pre-select session (if session checkboxes exist)
+  if (session) {
+    var sessionCheckbox = document.querySelector('input[name="session"][value="' + session + '"]');
+    if (sessionCheckbox) sessionCheckbox.checked = true;
+  }
+
+  // INTERNAL_MODE_START
+  // !! 發給客戶前，應 strip 掉 INTERNAL_MODE_START 到 INTERNAL_MODE_END 之間的所有程式碼 !!
+  window.buildInternalCostTables = function() {
+    try {
+    var R = window._SEC_RATE || 0.2;
+    var CT = window._SEC_CHARTER || 85888;
+    var ID = window._SEC_INST_DAILY || 3000;
+    var IDAYS = window._SEC_INST_DAYS || 5;
+    var BAJ = window._SEC_BASE_A || 77870;
+    var items = getBreakdownItems();
+    var dailyItems = items.map(function(it) {
+      var day = it.name.match(/^Day\d/);
+      return {
+        day: day ? day[0].replace('Day', 'Day ') : '',
+        name: it.name.replace(/^Day\d\s*/, ''),
+        adultNTD: it.adultJPY * R,
+        childNTD: it.childJPY * R
+      };
+    });
+
+    var fmtN = function(n) { return Math.round(n).toLocaleString('en-US'); };
+
+    var dailyBody = document.getElementById('internalDailyBody');
+    if (dailyBody) {
+      var rows = '';
+      var totalA = 0, totalC = 0;
+      for (var i = 0; i < dailyItems.length; i++) {
+        var d = dailyItems[i];
+        totalA += d.adultNTD;
+        totalC += d.childNTD;
+        rows += '<tr><td>' + d.day + '</td><td>' + d.name + '</td><td class="num">' + fmtN(d.adultNTD) + '</td><td class="num">' + fmtN(d.childNTD) + '</td></tr>';
+      }
+      rows += '<tr class="subtotal"><td colspan="2">行程費用小計</td><td class="num">' + fmtN(totalA) + '</td><td class="num">' + fmtN(totalC) + '</td></tr>';
+      dailyBody.innerHTML = rows;
+    }
+
+    var fixedBody = document.getElementById('internalFixedBody');
+    if (fixedBody) {
+      var cs = window._SEC_CONFIG || {};
+      var adults = cs.adults || 2;
+      var childBed = cs.childBed || 0;
+      var childNoBed = cs.childNoBed || 0;
+      var infants = cs.infant || 0;
+      var total = adults + childBed + childNoBed + infants;
+      var charterPP = total > 0 ? CT / total : 0;
+      var adultTravelNTD = BAJ * R;
+      var actualDays = IDAYS;
+      var instructorCost = ID * actualDays + adultTravelNTD;
+      var instructorPP = total > 0 ? instructorCost / total : 0;
+
+      var fRows = '';
+      fRows += '<tr><td>包車總費用 NT$' + fmtN(CT) + ' ÷ ' + total + ' 人</td><td class="num">NT$' + fmtN(charterPP) + ' /人</td></tr>';
+      fRows += '<tr><td>講師費 NT$' + fmtN(ID) + ' × ' + actualDays + '天 + 一位成人旅費 NT$' + fmtN(adultTravelNTD) + '</td><td class="num">NT$' + fmtN(instructorCost) + ' 總計</td></tr>';
+      fRows += '<tr><td>講師攤分 ÷ ' + total + ' 人</td><td class="num">NT$' + fmtN(instructorPP) + ' /人</td></tr>';
+      fRows += '<tr><td>旅行社代辦手續費</td><td class="num">售價 × 2%</td></tr>';
+      fixedBody.innerHTML = fRows;
+    }
+
+    var marginBody = document.getElementById('internalMarginBody');
+    if (marginBody) {
+      var tiers = window._SEC_TIERS || {};
+      var tierBedInfo = tiers.bed || {priceLow:49000,priceHigh:58000};
+      var tierNoBedInfo = tiers.noBed || {priceLow:44000,priceHigh:52000};
+      var tierSingleInfo = tiers.singleRoom || {priceLow:69000,priceHigh:79000};
+      var mRows = '';
+      mRows += '<tr><td>佔床售價（大人/小孩7+）</td><td class="num">NT$' + fmtN(tierBedInfo.priceLow) + '~' + fmtN(tierBedInfo.priceHigh) + '</td></tr>';
+      mRows += '<tr><td>不佔床售價（小孩2-6）</td><td class="num">NT$' + fmtN(tierNoBedInfo.priceLow) + '~' + fmtN(tierNoBedInfo.priceHigh) + '</td></tr>';
+      mRows += '<tr><td>單人房售價</td><td class="num">NT$' + fmtN(tierSingleInfo.priceLow) + '~' + fmtN(tierSingleInfo.priceHigh) + '</td></tr>';
+      mRows += '<tr><td>毛利率</td><td class="num">由費用試算器即時計算</td></tr>';
+      marginBody.innerHTML = mRows;
+    }
+    } catch(e) { console.error('buildInternalCostTables error:', e); }
+  }
+
+  // Internal mode: show internal elements and build tables
+  if (mode === 'internal' && key === 'sec2026') {
+    document.querySelectorAll('.internal-only').forEach(function(el) {
+      el.style.display = 'block';
+    });
+    buildInternalCostTables();
+  }
+  // INTERNAL_MODE_END
+
+  // Non-internal mode: remove internal DOM elements and clean up cost variables
+  if (!(mode === 'internal' && key === 'sec2026')) {
+    document.querySelectorAll('.internal-only').forEach(function(el) {
+      el.parentNode.removeChild(el);
+    });
+    // Clean up any cost-related globals that may have leaked
+    try { delete window.buildInternalCostTables; } catch(e) {}
+  }
+})();
+
+// ==================== Registration Form Logic ==================== //
+(function() {
+  'use strict';
+
+  // Submit registration
+  window.submitRegistration = function(e) {
+    e.preventDefault();
+
+    // Validate consent
+    var consentImage = document.getElementById('consentImage');
+    var consentData = document.getElementById('consentData');
+    if (!consentImage.checked || !consentData.checked) {
+      alert('請勾選肖像權使用同意及個人資料使用同意後才能送出報名。');
+      return;
+    }
+
+    var form = document.getElementById('regForm');
+    var fd = new FormData(form);
+
+    // Build email body with config summary
+    var configSummaryEl = document.getElementById('configSummary');
+    var configSummary = configSummaryEl ? configSummaryEl.textContent.trim() : '';
+
+    var body = '【SEC 福井恐龍之旅 報名表】\n\n';
+    body += '◆ 行程配置摘要\n';
+    body += configSummary + '\n\n';
+
+    // Contact
+    body += '◆ 主要聯絡人\n';
+    body += '  姓名：' + (fd.get('contactName') || '') + '\n';
+    body += '  電話：' + (fd.get('contactPhone') || '') + '\n\n';
+
+    // Participants
+    var blocks = document.querySelectorAll('.reg-participant-block');
+    body += '◆ 參加者（共 ' + blocks.length + ' 位）\n';
+    for (var i = 1; i <= blocks.length; i++) {
+      body += '  第' + i + '位：' + (fd.get('p' + i + 'Name') || '') + ' / 生日：' + (fd.get('p' + i + 'Birthday') || '') + ' / 身分證：' + (fd.get('p' + i + 'ID') || '') + '\n';
+    }
+    body += '\n';
+
+    // Special needs
+    var specialNeeds = fd.get('specialNeeds') || '無';
+    body += '◆ 特殊需求：' + specialNeeds + '\n\n';
+
+    body += '◆ 肖像權同意：是\n';
+    body += '◆ 個資使用同意：是\n';
+
+    var subject = encodeURIComponent('【報名】SEC 福井恐龍之旅 - ' + (fd.get('contactName') || ''));
+    var bodyEnc = encodeURIComponent(body);
+    window.location.href = 'mailto:mail@sec.ventures?subject=' + subject + '&body=' + bodyEnc;
+
+    // Show thank you
+    document.getElementById('regForm').style.display = 'none';
+    document.getElementById('regThankYou').style.display = 'block';
+  };
+})();
+
+
+// ==================== Image Fallback ==================== //
+(function() {
+  'use strict';
+  document.querySelectorAll('.venue-card-photo, .option-card-photo, .day-image-wrapper img').forEach(function(img) {
+    img.addEventListener('error', function() {
+      var fallback = document.createElement('div');
+      fallback.className = 'venue-img-fallback';
+      fallback.style.width = '100%';
+      fallback.style.height = img.height ? img.height + 'px' : '200px';
+      fallback.textContent = img.alt || '圖片載入失敗';
+      img.parentElement.replaceChild(fallback, img);
+    });
+  });
+})();
+
+// ==================== Sticky Nav IntersectionObserver ==================== //
+(function() {
+  'use strict';
+  var navIds = ['itinerary', 'calc-reg', 'highlights', 'travel-info', 'about-sec'];
+  var sections = [];
+  var navLinks = document.querySelectorAll('.nav-link');
+  navIds.forEach(function(id) {
+    var el = document.getElementById(id);
+    if (el) sections.push(el);
+  });
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        navLinks.forEach(function(link) { link.classList.remove('active'); });
+        var activeLink = document.querySelector('.nav-link[href="#' + entry.target.id + '"]');
+        if (activeLink) activeLink.classList.add('active');
+      }
+    });
+  }, { threshold: 0.3 });
+  sections.forEach(function(section) { observer.observe(section); });
+})();
+
+// ==================== Travel Info Tabs ==================== //
+(function() {
+  'use strict';
+  document.querySelectorAll('.info-tab').forEach(function(tab) {
+    tab.addEventListener('click', function() {
+      document.querySelectorAll('.info-tab').forEach(function(t) { t.classList.remove('active'); });
+      document.querySelectorAll('.info-panel').forEach(function(p) { p.classList.remove('active'); });
+      tab.classList.add('active');
+      var panel = document.querySelector('.info-panel[data-panel="' + tab.dataset.tab + '"]');
+      if (panel) panel.classList.add('active');
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
